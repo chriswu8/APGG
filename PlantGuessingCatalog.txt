@@ -1,0 +1,891 @@
+Plant Guessing Game Catalog v1
+==============================
+
+Scope.
+This catalog is a curated common-name set for a plant guessing game. It includes familiar trees, flowers, herbs, crops, vegetables, fruits, grasses, ferns, mosses, succulents, and aquatic plants. It excludes fungi because fungi are not plants. Broad crop answers use one species-level anchor and avoid cultivar-level names unless the common game answer depends on a cultivated form.
+Taxonomy is a game-ready anchor, not a final scientific authority. Validate production data against current taxonomic databases before release.
+Population details use qualitative language when precise global counts are unavailable.
+
+Entry format.
+Common name.
+Phylogeny. General category > specific category > genus > species.
+Profile. Range and habitat. Diet or nutrition. Habits and life cycle. Interesting facts. Population and domestication or cultivation status.
+Game notes. Difficulty, clue style, and similar answers to avoid confusing.
+
+
+## A.
+
+### Acacia, golden wattle.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fabales > Fabaceae > Acacia > Acacia pycnantha.
+Profile. A flowering shrub or small tree native to southeastern Australia. It grows in open woodland, scrub, and dry forest and fixes nitrogen through root-associated bacteria. It has bright yellow flower heads and flattened leaf-like phyllodes instead of typical broad leaves. Wild populations are locally common in parts of Australia, and the species is widely cultivated as an ornamental. It is not domesticated.
+Game notes. Good clue: yellow-flowered Australian wattle.
+
+### Aloe vera.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Asphodelaceae > Aloe > Aloe vera.
+Profile. A succulent plant probably native to the Arabian Peninsula and long cultivated in warm dry regions. It stores water in thick fleshy leaves and uses photosynthesis adapted to drought. The clear leaf gel is widely used in skin-care and household preparations. Wild origins are uncertain because cultivation is ancient and widespread. It is cultivated but not domesticated in the crop-breeding sense.
+Game notes. Good clue: spiky succulent with soothing gel.
+
+### Apple.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Malus > Malus domestica.
+Profile. A fruit tree domesticated from wild apples of Central Asia and related species. It grows in temperate orchards and produces blossoms that depend heavily on insect pollination. The fleshy fruit is eaten fresh, cooked, dried, or pressed. Cultivated populations are global, while wild relatives are conservation priorities in parts of their native range. It is domesticated.
+Game notes. Avoid cultivar-level answers such as Fuji or Granny Smith.
+
+### Apricot.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Prunus > Prunus armeniaca.
+Profile. A deciduous fruit tree associated with Central and East Asia and now cultivated in many temperate and dry-summer regions. It flowers early and produces soft orange stone fruits. It grows best in sunny sites with well-drained soil. Cultivated populations are widespread, while truly wild populations are more localized. It is domesticated.
+Game notes. Good clue: small orange stone fruit.
+
+### Arabidopsis.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Arabidopsis > Arabidopsis thaliana.
+Profile. A small annual plant native to Europe, Asia, and North Africa and introduced elsewhere. It grows in disturbed ground, roadsides, and fields and completes its life cycle quickly. It is a major model organism in plant genetics because it has a small genome and is easy to grow. Wild populations are widespread. It is not domesticated.
+Game notes. Good hard clue: tiny lab plant used in genetics.
+
+### Artichoke, globe.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Cynara > Cynara cardunculus.
+Profile. A cultivated thistle from the Mediterranean region. The edible part is the immature flower bud, especially the fleshy base and inner bracts. It grows as a large perennial with spiny leaves and purple thistle-like flowers if allowed to bloom. Cultivated populations are common in Mediterranean-type climates. It is domesticated.
+Game notes. Good clue: edible flower bud.
+
+### Asparagus.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Asparagaceae > Asparagus > Asparagus officinalis.
+Profile. A perennial vegetable native to Europe, western Asia, and North Africa and cultivated widely. The edible spears are young shoots that emerge from underground crowns in spring. Mature plants become tall and fern-like, storing energy in roots for future shoots. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: spring vegetable spears.
+
+### Avocado.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Laurales > Lauraceae > Persea > Persea americana.
+Profile. A fruit tree native to Mesoamerica and now grown in warm subtropical and tropical regions. It produces oily, nutrient-rich fruits with a single large seed. It is evergreen and insect-pollinated, with complex flowering behavior that supports cross-pollination. Cultivated populations are widespread, while wild relatives and landraces need conservation attention. It is domesticated.
+Game notes. Good clue: creamy green fruit tree.
+
+
+## B.
+
+### Bamboo, common.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Bambusa > Bambusa vulgaris.
+Profile. A large clumping grass native or anciently cultivated in tropical Asia and now planted widely. It grows from woody culms and underground rhizomes and can produce new shoots rapidly. People use bamboo for construction, tools, food shoots, fiber, and ornamentals. Many stands are cultivated or naturalized, and wild origin is difficult to separate from long human use. It is cultivated but not fully domesticated.
+Game notes. Good clue: giant woody grass.
+
+### Banana.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Zingiberales > Musaceae > Musa > Musa acuminata.
+Profile. A large herbaceous plant native to Southeast Asia and one of the main ancestors of edible bananas. It grows from a corm and produces a pseudostem made of leaf bases. Cultivated bananas are usually seedless and propagated by suckers or tissue culture. Global cultivation is extensive, while wild Musa species remain important for breeding and conservation. It is domesticated in edible forms.
+Game notes. Avoid cultivar-level answers such as Cavendish.
+
+### Basil.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Ocimum > Ocimum basilicum.
+Profile. An aromatic herb probably native to tropical Asia and Africa and now cultivated worldwide. It grows as a soft annual or short-lived perennial with fragrant leaves. It is used fresh or dried in cooking, and flowers attract pollinators when plants bolt. Cultivated populations are common in gardens and farms. It is domesticated or strongly cultivated.
+Game notes. Good clue: fragrant herb used in pesto.
+
+### Bean, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fabales > Fabaceae > Phaseolus > Phaseolus vulgaris.
+Profile. A domesticated legume native to the Americas and now grown worldwide. It fixes nitrogen with root bacteria and produces edible pods and seeds. Growth forms include bush and climbing types, but those are game-excluded cultivar details. Cultivated populations are global, while wild relatives grow in the Americas. It is domesticated.
+Game notes. Use one entry for kidney beans, navy beans, pinto beans, and similar forms.
+
+### Beetroot.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Amaranthaceae > Beta > Beta vulgaris.
+Profile. A domesticated form of beet grown for an enlarged root and edible leaves. Its wild relatives occur around European, North African, and western Asian coasts. It stores sugars and pigments in the swollen root, giving many forms a red-purple color. Cultivated populations are widespread. It is domesticated.
+Game notes. Pair carefully with turnip and radish.
+
+### Birch, silver.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fagales > Betulaceae > Betula > Betula pendula.
+Profile. A deciduous tree native across Europe and parts of Asia. It grows in forests, heathlands, and disturbed sites and is often an early colonizer after disturbance. It has pale bark, wind-dispersed seeds, and catkins for flowers. Wild populations are widespread. It is not domesticated.
+Game notes. Good clue: pale-barked northern tree.
+
+### Blackberry, elmleaf.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Rubus > Rubus ulmifolius.
+Profile. A thorny shrub native to Europe and the Mediterranean region and introduced elsewhere. It grows in hedgerows, woodland edges, and disturbed habitats. It produces aggregate berries eaten by birds, mammals, and people. Some Rubus species are invasive outside their native ranges. It is cultivated in related forms but not fully domesticated as this wild species.
+Game notes. Good clue: thorny shrub with dark berries.
+
+### Blueberry, highbush.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Ericales > Ericaceae > Vaccinium > Vaccinium corymbosum.
+Profile. A shrub native to eastern North America and cultivated widely in acidic soils. It grows in wetlands, pine barrens, and open woods in the wild. It produces blue berries rich in pigments and relies on pollinators for good fruit set. Cultivated populations are widespread, and wild populations remain common in suitable habitat. It is domesticated in crop forms.
+Game notes. Good clue: blue fruit from an acid-loving shrub.
+
+### Broccoli.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica oleracea.
+Profile. A domesticated vegetable in the cabbage species group. It is grown for its green immature flower heads and stalks. The species descends from wild coastal cabbages of Europe and has been selected into many vegetable forms. Cultivation is global, and this entry shares a species with cabbage, kale, and cauliflower. It is domesticated.
+Game notes. Do not split broccoli varieties into separate answers.
+
+
+## C.
+
+### Cabbage.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica oleracea.
+Profile. A domesticated vegetable in the cabbage species group. It is grown for a dense head of overlapping leaves. The plant stores energy in leaves before flowering if allowed to complete its life cycle. Cultivated populations are global. It is domesticated.
+Game notes. Pair carefully with broccoli, kale, and cauliflower.
+
+### Cacao.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Theobroma > Theobroma cacao.
+Profile. A small evergreen tree native to tropical forests of Central and South America. It grows in warm humid shade and produces pods directly on the trunk and branches. Seeds inside the pods are fermented and processed into cocoa and chocolate. Cultivated populations are widespread in the tropics, while wild genetic diversity is concentrated in the Americas. It is domesticated.
+Game notes. Good clue: chocolate tree.
+
+### Cactus, saguaro.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Cactaceae > Carnegiea > Carnegiea gigantea.
+Profile. A giant cactus native to the Sonoran Desert of the southwestern United States and northwestern Mexico. It stores water in pleated stems and uses spines for protection and shade. Its flowers and fruits feed bats, birds, insects, and mammals. Wild populations are regionally protected and sensitive to climate, frost, and habitat change. It is not domesticated.
+Game notes. Good clue: tall desert cactus with arms.
+
+### Carrot.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Apiales > Apiaceae > Daucus > Daucus carota.
+Profile. A domesticated root vegetable derived from wild carrot relatives of Europe and western Asia. It stores sugars and pigments in a swollen taproot. The plant is biennial, producing a root the first year and flowers the second year. Cultivated populations are worldwide. It is domesticated.
+Game notes. Good clue: orange taproot vegetable.
+
+### Cauliflower.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica oleracea.
+Profile. A domesticated vegetable in the cabbage species group. It is grown for a compact white or colored flowering structure called a curd. The edible head is harvested before flowers fully develop. Cultivated populations are worldwide, and this entry shares a species with broccoli and cabbage. It is domesticated.
+Game notes. Pair carefully with broccoli.
+
+### Celery.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Apiales > Apiaceae > Apium > Apium graveolens.
+Profile. A wetland plant native to Europe, North Africa, and western Asia and domesticated as a vegetable. It grows in moist soils and produces aromatic leaves, stems, and seeds. Modern celery is selected for thick crisp leaf stalks. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: crunchy green stalk vegetable.
+
+### Cherry, sweet.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Prunus > Prunus avium.
+Profile. A deciduous tree native to Europe and western Asia and cultivated in temperate orchards. It flowers in spring and produces sweet stone fruits eaten by birds and people. It needs winter chilling and pollination for strong fruit production. Cultivated populations are widespread, and wild forms remain in forests and hedgerows. It is domesticated in orchard forms.
+Game notes. Good clue: sweet red stone fruit.
+
+### Chestnut, sweet.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fagales > Fagaceae > Castanea > Castanea sativa.
+Profile. A deciduous tree native to southeastern Europe and western Asia and cultivated around the Mediterranean and beyond. It produces starchy edible nuts inside spiny burs. It can live for centuries and has been managed in coppice and orchard systems. Wild and cultivated populations are affected regionally by pests and diseases. It is cultivated and partly domesticated.
+Game notes. Good clue: edible nut in a spiny burr.
+
+### Chili pepper.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Solanales > Solanaceae > Capsicum > Capsicum annuum.
+Profile. A domesticated pepper species native to the Americas and grown worldwide. It produces fruits ranging from sweet to hot because of capsaicinoid compounds. It grows as a warm-season perennial in frost-free climates and an annual in cooler gardens. Cultivated populations are global. It is domesticated.
+Game notes. Avoid cultivar-level answers such as jalapeno or bell pepper.
+
+### Coconut.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Arecales > Arecaceae > Cocos > Cocos nucifera.
+Profile. A tropical palm associated with coastal regions of the Indo-Pacific and now planted throughout the tropics. It grows in sandy, salty, sunny habitats and produces buoyant fruits that can disperse by ocean currents. The nut provides water, oil, fiber, and food. Cultivated and naturalized populations are widespread. It is domesticated or strongly cultivated.
+Game notes. Good clue: beach palm with a giant seed.
+
+### Coffee, arabica.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Gentianales > Rubiaceae > Coffea > Coffea arabica.
+Profile. An evergreen shrub or small tree native to highland forests of Ethiopia and nearby regions. It grows under mild tropical conditions and produces red fruits called coffee cherries. The roasted seeds are used to make coffee. Cultivated populations are global in suitable climates, while wild genetic diversity is much more limited. It is domesticated.
+Game notes. Good clue: plant behind morning coffee.
+
+### Corn, maize.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Zea > Zea mays.
+Profile. A domesticated grass from Mesoamerica and one of the world's major crops. It grows tall stalks with separate male tassels and female ears. Kernels are used for food, feed, starch, oil, and industrial products. Cultivated populations are global and highly dependent on human planting. It is domesticated.
+Game notes. Use one entry for sweet corn, popcorn, and field corn.
+
+### Cotton, upland.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Gossypium > Gossypium hirsutum.
+Profile. A shrub native to the Americas and now grown widely in warm regions. It produces seed capsules with long cellulose fibers used for textiles. The plant also produces seeds used for oil and animal feed after processing. Cultivated populations dominate, while wild relatives remain important for breeding. It is domesticated.
+Game notes. Good clue: plant fiber used for clothing.
+
+### Cucumber.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cucurbitales > Cucurbitaceae > Cucumis > Cucumis sativus.
+Profile. A domesticated vine native to South Asia and cultivated worldwide. It climbs or sprawls and produces watery edible fruits. It has separate male and female flowers in many forms and benefits from pollination unless bred for seedless fruit. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: cool green vine fruit.
+
+
+## D.
+
+### Daffodil.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Amaryllidaceae > Narcissus > Narcissus pseudonarcissus.
+Profile. A bulb-forming spring flower native to western Europe. It grows in woodlands, meadows, and gardens and stores energy underground in a bulb. Its yellow trumpet-shaped flowers appear early in the season. Wild populations are localized, and garden plantings are widespread. It is ornamental and not domesticated as a food crop.
+Game notes. Good clue: yellow spring bulb flower.
+
+### Dahlia.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Dahlia > Dahlia pinnata.
+Profile. A flowering plant native to Mexico and Central America and widely grown as an ornamental. It grows from tuberous roots and produces showy composite flower heads. Many garden dahlias are hybrids, but this species works as a representative game anchor. Cultivated populations are common, and wild relatives remain in Mexico and nearby regions. It is cultivated but not broadly domesticated.
+Game notes. Avoid cultivar-level flower names.
+
+### Daisy, oxeye.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Leucanthemum > Leucanthemum vulgare.
+Profile. A perennial wildflower native to Europe and parts of Asia and introduced widely. It grows in meadows, roadsides, and disturbed grasslands. Its flower head has white ray florets around yellow disc florets. It can become weedy outside its native range. It is not domesticated.
+Game notes. Good clue: classic white-and-yellow daisy.
+
+### Dandelion, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Taraxacum > Taraxacum officinale.
+Profile. A widespread herbaceous plant native to Eurasia and naturalized in many regions. It grows in lawns, fields, roadsides, and disturbed soils. It has yellow flower heads, milky sap, a taproot, and wind-dispersed seed heads. It is common and often treated as a weed, though leaves and flowers are edible. It is not domesticated.
+Game notes. Good clue: lawn plant with puffball seeds.
+
+### Date palm.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Arecales > Arecaceae > Phoenix > Phoenix dactylifera.
+Profile. A palm long cultivated in arid regions of North Africa and western Asia. It grows where groundwater or irrigation supports its roots in hot dry climates. It produces sweet dates in large hanging clusters. Cultivated populations are ancient and widespread, while wild ancestry is complex. It is domesticated.
+Game notes. Good clue: desert palm with sweet fruit.
+
+### Dogwood, flowering.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cornales > Cornaceae > Cornus > Cornus florida.
+Profile. A small deciduous tree native to eastern North America. It grows in forest understories and woodland edges. Its showy white or pink structures are bracts surrounding small true flowers. Wild populations are affected in some areas by dogwood anthracnose and habitat changes. It is ornamental but not domesticated.
+Game notes. Good clue: spring tree with showy bracts.
+
+### Dragon fruit.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Cactaceae > Selenicereus > Selenicereus undatus.
+Profile. A climbing cactus native to tropical regions of the Americas and cultivated in warm climates worldwide. It grows on supports and produces large night-blooming flowers. The fruit has bright skin and white or red flesh with many tiny seeds. Cultivated populations are widespread. It is domesticated or strongly cultivated.
+Game notes. Good clue: cactus fruit with bright pink skin.
+
+### Durian.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Durio > Durio zibethinus.
+Profile. A tropical tree native to Southeast Asian rainforests and cultivated for large spiny fruits. It grows in warm humid forests and orchards. The fruit is famous for a strong odor and rich custard-like flesh. Cultivated populations are common in Southeast Asia, while wild relatives are forest-dependent. It is domesticated or strongly cultivated.
+Game notes. Good clue: spiky fruit with a powerful smell.
+
+
+## E.
+
+### Eggplant.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Solanales > Solanaceae > Solanum > Solanum melongena.
+Profile. A domesticated nightshade crop associated with South and Southeast Asia. It grows as a warm-season herbaceous perennial or annual and produces glossy edible fruits. Fruits vary widely in shape and color, but cultivar names should stay out of the game catalog. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: purple nightshade vegetable.
+
+### Elderberry, black.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Dipsacales > Adoxaceae > Sambucus > Sambucus nigra.
+Profile. A shrub or small tree native to Europe, North Africa, and western Asia. It grows in hedgerows, woodland edges, and disturbed soils. It produces flat clusters of white flowers and dark berries used in syrups and preserves after proper preparation. Wild populations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: shrub with elderflowers and dark berries.
+
+### Elm, American.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Ulmaceae > Ulmus > Ulmus americana.
+Profile. A large deciduous tree native to eastern and central North America. It grows in floodplains, bottomlands, and urban plantings. It has arching branches and wind-dispersed winged seeds. Populations were heavily affected by Dutch elm disease. It is not domesticated.
+Game notes. Good clue: classic vase-shaped street tree.
+
+### Eucalyptus, river red gum.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Myrtales > Myrtaceae > Eucalyptus > Eucalyptus camaldulensis.
+Profile. A large tree native to Australia, especially along rivers and floodplains. It has aromatic leaves, peeling bark, and flowers that feed nectar-loving insects and birds. It tolerates heat and periodic flooding. Wild populations are widespread in Australia, and it is planted in many countries. It is not domesticated.
+Game notes. Good clue: Australian gum tree.
+
+### Euphorbia, crown of thorns.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malpighiales > Euphorbiaceae > Euphorbia > Euphorbia milii.
+Profile. A spiny succulent shrub native to Madagascar and grown as an ornamental. It stores water in fleshy stems and has toxic milky sap typical of many euphorbias. The colorful display comes from bracts around small flowers. It is widely cultivated and not domesticated.
+Game notes. Good clue: thorny houseplant with colorful bracts.
+
+### Evening primrose, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Myrtales > Onagraceae > Oenothera > Oenothera biennis.
+Profile. A biennial plant native to eastern and central North America and naturalized elsewhere. It grows in fields, roadsides, dunes, and disturbed soils. Yellow flowers often open in the evening and attract night pollinators. Wild populations are widespread. It is not domesticated, though it is cultivated for seed oil.
+Game notes. Good clue: yellow flower that opens near evening.
+
+
+## F.
+
+### Fern, bracken.
+Phylogeny. Plantae > Polypodiophyta > Polypodiopsida > Polypodiales > Dennstaedtiaceae > Pteridium > Pteridium aquilinum.
+Profile. A widespread fern found on every continent except Antarctica. It grows from deep rhizomes in forests, heathlands, grasslands, and disturbed sites. It reproduces by spores rather than seeds and can form large dense stands. It is common and sometimes invasive or toxic to grazing animals. It is not domesticated.
+Game notes. Good clue: seedless plant with large fronds.
+
+### Fig, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Moraceae > Ficus > Ficus carica.
+Profile. A small tree native to the Mediterranean region and western Asia and cultivated widely in warm climates. It produces syconia, which are inside-out flower structures commonly called figs. Many figs have specialized pollination relationships with fig wasps. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: fruit with flowers hidden inside.
+
+### Flax.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malpighiales > Linaceae > Linum > Linum usitatissimum.
+Profile. A domesticated annual plant grown for fiber and oilseed. It likely originated from wild flax in the eastern Mediterranean and western Asia. Its stem fibers are used to make linen, and its seeds produce linseed oil. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: source of linen.
+
+### Forget-me-not, wood.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Boraginales > Boraginaceae > Myosotis > Myosotis sylvatica.
+Profile. A small flowering plant native to Europe and commonly grown in gardens. It grows in moist woods, meadows, and shaded edges. It produces clusters of small blue flowers with yellow centers. It is cultivated as an ornamental and can self-seed. It is not domesticated.
+Game notes. Good clue: tiny blue flower with a memorable name.
+
+### Foxglove, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Plantaginaceae > Digitalis > Digitalis purpurea.
+Profile. A biennial or short-lived perennial native to Europe and naturalized elsewhere. It grows in woodland clearings, banks, and disturbed soils. Tall spikes carry tubular purple flowers visited by bees. It contains cardiac glycosides and should not be eaten casually. It is ornamental but not domesticated.
+Game notes. Good clue: tall purple bells that are poisonous.
+
+### Frangipani.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Gentianales > Apocynaceae > Plumeria > Plumeria rubra.
+Profile. A small tropical tree native to Mexico, Central America, and northern South America and planted widely. It grows in warm climates and produces fragrant flowers used in ornamentals and leis. It has milky sap and drought-tolerant branches. Cultivated populations are common in tropical and subtropical gardens. It is not domesticated.
+Game notes. Good clue: fragrant tropical flower tree.
+
+
+## G.
+
+### Garlic.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Amaryllidaceae > Allium > Allium sativum.
+Profile. A domesticated bulb crop of ancient origin, probably from Central Asia and related regions. It grows from cloves and produces aromatic sulfur compounds that give the bulb its strong smell and flavor. It is usually propagated vegetatively rather than from seed. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: pungent bulb used in cooking.
+
+### Ginger.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Zingiberales > Zingiberaceae > Zingiber > Zingiber officinale.
+Profile. A tropical herbaceous plant domesticated in Asia and grown for its aromatic rhizome. It grows in warm humid climates with leafy shoots emerging from underground stems. The rhizome is used fresh, dried, candied, or powdered. Cultivated populations are widespread, and true wild forms are uncertain. It is domesticated.
+Game notes. Good clue: spicy rhizome.
+
+### Ginkgo.
+Phylogeny. Plantae > Ginkgophyta > Ginkgoopsida > Ginkgoales > Ginkgoaceae > Ginkgo > Ginkgo biloba.
+Profile. A distinctive tree native to China and planted worldwide. It is the only living species in its division and has fan-shaped leaves. It is dioecious, with separate male and female trees, and female trees produce strong-smelling seeds. Wild native populations are limited and complicated by long cultivation history. It is cultivated but not domesticated.
+Game notes. Good clue: living-fossil tree with fan leaves.
+
+### Grape, wine grape.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Vitales > Vitaceae > Vitis > Vitis vinifera.
+Profile. A woody vine native to the Mediterranean region, western Asia, and parts of Europe. It climbs with tendrils and produces clusters of berries. The fruit is used fresh, dried as raisins, pressed for juice, and fermented. Cultivated populations are global, while wild grapevines are regionally threatened in parts of their range. It is domesticated.
+Game notes. Avoid cultivar-level answers such as Cabernet or Thompson Seedless.
+
+### Grapefruit.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Rutaceae > Citrus > Citrus x paradisi.
+Profile. A cultivated citrus tree that originated as a hybrid in the Caribbean. It grows in warm subtropical regions and produces large tart-sweet fruits. Like other citrus, it has aromatic oil glands in the peel and evergreen leaves. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: large bittersweet citrus.
+
+### Grass, Bermuda.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Cynodon > Cynodon dactylon.
+Profile. A warm-season grass native to Africa, Asia, southern Europe, and Australia and introduced widely. It spreads by stolons and rhizomes, forming dense mats. It is used for lawns, sports fields, pasture, and erosion control. It is common and sometimes invasive. It is cultivated but not domesticated.
+Game notes. Good clue: tough creeping lawn grass.
+
+
+## H.
+
+### Hawthorn, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Crataegus > Crataegus monogyna.
+Profile. A thorny shrub or small tree native to Europe, North Africa, and western Asia. It grows in hedgerows, woodlands, and scrub. It produces white spring flowers and red fruits called haws that feed birds and mammals. Wild populations are widespread, and it is planted for hedges. It is not domesticated.
+Game notes. Good clue: thorny hedge with red haws.
+
+### Hazelnut, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fagales > Betulaceae > Corylus > Corylus avellana.
+Profile. A shrub or small tree native to Europe and western Asia. It grows in woodlands, hedgerows, and scrub and produces edible nuts in husks. It has separate male catkins and small female flowers. Cultivated forms are important nut crops, while wild populations are widespread. It is cultivated and partly domesticated.
+Game notes. Good clue: nut shrub with catkins.
+
+### Heather.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Ericales > Ericaceae > Calluna > Calluna vulgaris.
+Profile. A low evergreen shrub native to Europe and parts of western Asia. It grows on acidic heathlands, moors, bog edges, and open woods. Purple-pink flowers support bees and other pollinators. Wild populations are widespread in suitable habitats and influenced by fire and grazing management. It is not domesticated.
+Game notes. Good clue: purple moorland shrub.
+
+### Hibiscus, roselle.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Hibiscus > Hibiscus sabdariffa.
+Profile. A tropical plant probably native to Africa and cultivated in warm regions. It grows as a shrub-like annual or perennial and produces fleshy red calyces used for teas, sauces, and preserves. It also provides fiber in some uses. Cultivated populations are widespread in the tropics and subtropics. It is domesticated or strongly cultivated.
+Game notes. Good clue: red hibiscus used for tart tea.
+
+### Holly, English.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Aquifoliales > Aquifoliaceae > Ilex > Ilex aquifolium.
+Profile. An evergreen tree or shrub native to Europe, North Africa, and western Asia. It grows in woods, hedges, and shaded habitats. It has glossy spiny leaves and red berries that feed birds but are not safe for casual human eating. Wild populations are widespread, and it is planted ornamentally. It is not domesticated.
+Game notes. Good clue: spiny evergreen holiday plant.
+
+### Hops.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Cannabaceae > Humulus > Humulus lupulus.
+Profile. A climbing perennial vine native to temperate Eurasia and North America. It grows from rhizomes and climbs with rough twining stems. Female flower cones contain aromatic resins used in brewing and herbal products. Cultivated populations are widespread, and wild populations occur in moist hedgerows and river edges. It is domesticated or strongly cultivated.
+Game notes. Good clue: cone-producing vine used for bitterness.
+
+### Hosta.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Asparagaceae > Hosta > Hosta plantaginea.
+Profile. A leafy perennial native to East Asia and widely grown in shade gardens. It grows from crowns and produces broad leaves plus lily-like flowers. Many garden hostas are hybrids or cultivars, so this species is a representative anchor. Cultivated populations are common. It is ornamental but not domesticated.
+Game notes. Good clue: shade garden plant with broad leaves.
+
+### Hydrangea, bigleaf.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cornales > Hydrangeaceae > Hydrangea > Hydrangea macrophylla.
+Profile. A shrub native to Japan and cultivated worldwide as an ornamental. It grows in moist woodland edges and gardens. Flower color in many forms changes with soil chemistry because aluminum availability affects pigments. Cultivated populations are widespread. It is ornamental but not domesticated.
+Game notes. Good clue: garden shrub with blue or pink flower balls.
+
+
+## I.
+
+### Iris, German.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Iridaceae > Iris > Iris germanica.
+Profile. A rhizomatous flowering plant widely cultivated in temperate gardens. It has sword-shaped leaves and large showy flowers with falls and standards. The exact wild origin is complex because of long cultivation and hybridization. Cultivated populations are common, and it is not domesticated as a food crop.
+Game notes. Good clue: showy flower with sword-like leaves.
+
+### Ivy, English.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Apiales > Araliaceae > Hedera > Hedera helix.
+Profile. An evergreen climbing vine native to Europe and western Asia and introduced widely. It climbs with aerial rootlets and also spreads along the ground. Mature vines flower and produce berries that feed birds. It can become invasive outside its native range. It is not domesticated.
+Game notes. Good clue: evergreen wall-climbing vine.
+
+
+## J.
+
+### Jacaranda.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Bignoniaceae > Jacaranda > Jacaranda mimosifolia.
+Profile. A flowering tree native to parts of South America and planted in warm cities worldwide. It grows in subtropical climates and produces large displays of purple-blue flowers. It has fern-like compound leaves and woody seed capsules. Cultivated populations are common, while native populations are more localized. It is ornamental but not domesticated.
+Game notes. Good clue: purple street tree.
+
+### Jasmine, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Oleaceae > Jasminum > Jasminum officinale.
+Profile. A climbing shrub native to western Asia and nearby regions and cultivated widely. It grows in warm temperate and subtropical gardens and produces fragrant white flowers. The flowers are used in perfumery and tea scenting. Cultivated populations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: fragrant white climbing flower.
+
+### Juniper, common.
+Phylogeny. Plantae > Pinophyta > Pinopsida > Pinales > Cupressaceae > Juniperus > Juniperus communis.
+Profile. An evergreen conifer found across much of the Northern Hemisphere. It grows as a shrub or small tree in heaths, mountains, open woods, and cold regions. It produces berry-like cones eaten by birds and used as a flavoring. Wild populations are widespread but locally affected by habitat change. It is not domesticated.
+Game notes. Good clue: conifer with blue berry-like cones.
+
+### Jute.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Corchorus > Corchorus olitorius.
+Profile. A warm-climate annual plant cultivated for bast fiber and edible leaves. It is associated with tropical Africa and Asia and grows best in warm humid regions. Fibers from the stem are used for sacks, rope, and coarse textiles. Cultivated populations are common in South Asia and other tropical areas. It is domesticated or strongly cultivated.
+Game notes. Good clue: fiber plant used for burlap-like material.
+
+
+## K.
+
+### Kale.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica oleracea.
+Profile. A domesticated leafy vegetable in the cabbage species group. It is grown for loose edible leaves rather than a compact head. It tolerates cool weather and can become sweeter after frost. Cultivated populations are global, and it shares a species with cabbage, broccoli, and cauliflower. It is domesticated.
+Game notes. Pair carefully with cabbage.
+
+### Kapok.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Ceiba > Ceiba pentandra.
+Profile. A tall tropical tree native to the Americas and West Africa and cultivated or naturalized elsewhere. It grows in tropical forests and produces large seed pods filled with silky fibers. The buoyant fiber has been used for stuffing and insulation. Wild populations are widespread in tropical forests, and planted trees are common. It is not domesticated.
+Game notes. Good clue: giant tropical tree with silky seed fiber.
+
+### Kiwifruit.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Ericales > Actinidiaceae > Actinidia > Actinidia deliciosa.
+Profile. A woody vine native to China and cultivated in temperate and subtropical regions. It climbs supports and produces fuzzy brown fruits with green flesh. Male and female flowers are usually on separate plants, so orchards need pollination planning. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: fuzzy fruiting vine.
+
+### Kudzu.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fabales > Fabaceae > Pueraria > Pueraria montana.
+Profile. A fast-growing vine native to East and Southeast Asia and introduced elsewhere. It climbs trees, fences, and structures and fixes nitrogen through root bacteria. It was planted for forage and erosion control in some regions but became invasive in parts of the southeastern United States. Wild and naturalized populations can be aggressive outside the native range. It is not domesticated.
+Game notes. Good clue: vine that can cover landscapes.
+
+
+## L.
+
+### Lavender, English.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Lavandula > Lavandula angustifolia.
+Profile. An aromatic shrub native to the Mediterranean region. It grows in sunny, well-drained, dry habitats and produces purple flower spikes. Oils from the flowers are used in fragrance, cosmetics, and household products. Cultivated populations are widespread, and wild populations are localized in native habitats. It is cultivated but not domesticated.
+Game notes. Good clue: purple fragrant herb.
+
+### Lemon.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Rutaceae > Citrus > Citrus limon.
+Profile. A cultivated citrus tree of hybrid origin, grown in warm subtropical regions. It produces acidic yellow fruits with aromatic peel oils. The tree is evergreen and sensitive to hard frost. Cultivated populations are global in suitable climates. It is domesticated.
+Game notes. Good clue: sour yellow citrus.
+
+### Lemongrass.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Cymbopogon > Cymbopogon citratus.
+Profile. A tropical grass likely native to South or Southeast Asia and cultivated widely. It grows in clumps with long aromatic leaves. The stems and leaves have a lemon-like scent and are used in cooking and teas. Cultivated populations are widespread in warm regions. It is domesticated or strongly cultivated.
+Game notes. Good clue: lemon-scented grass.
+
+### Lettuce.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Lactuca > Lactuca sativa.
+Profile. A domesticated leafy vegetable derived from wild lettuce relatives of the Mediterranean and western Asia. It grows quickly and is usually harvested before flowering. It produces milky sap and can become bitter when it bolts. Cultivated populations are global. It is domesticated.
+Game notes. Avoid cultivar-level answers such as romaine or iceberg.
+
+### Lilac, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Oleaceae > Syringa > Syringa vulgaris.
+Profile. A deciduous shrub native to the Balkans and widely planted in temperate gardens. It produces fragrant spring flower clusters in purple, white, or pink tones. It spreads by shoots and tolerates cold winters. Cultivated populations are widespread, while wild populations are more limited. It is ornamental but not domesticated.
+Game notes. Good clue: fragrant spring shrub.
+
+### Lily, Easter.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Liliales > Liliaceae > Lilium > Lilium longiflorum.
+Profile. A bulb-forming lily native to islands of southern Japan and Taiwan. It grows from an underground bulb and produces large white trumpet flowers. It is widely cultivated for ornamental and holiday use. Wild populations are much more restricted than cultivated stocks. It is ornamental but not domesticated.
+Game notes. Good clue: white trumpet lily.
+
+### Lotus, sacred.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Proteales > Nelumbonaceae > Nelumbo > Nelumbo nucifera.
+Profile. An aquatic plant native across parts of Asia and northern Australia and cultivated widely. It grows in ponds and wetlands with roots in mud and leaves held above water. Seeds can remain viable for exceptionally long periods, and many plant parts are edible. Wild and cultivated populations are widespread in suitable wetlands. It is cultivated and semi-domesticated in food forms.
+Game notes. Good clue: sacred pond flower with round leaves.
+
+
+## M.
+
+### Magnolia, southern.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Magnoliales > Magnoliaceae > Magnolia > Magnolia grandiflora.
+Profile. An evergreen tree native to the southeastern United States. It grows in forests, bottomlands, and ornamental landscapes. It has large glossy leaves and large fragrant white flowers. Wild populations are regionally common, and plantings are widespread in warm temperate areas. It is ornamental but not domesticated.
+Game notes. Good clue: evergreen tree with huge white flowers.
+
+### Mango.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Anacardiaceae > Mangifera > Mangifera indica.
+Profile. A tropical fruit tree native to South Asia and cultivated worldwide in warm regions. It is evergreen and produces resinous leaves, flower panicles, and fleshy stone fruits. Mango fruits are eaten fresh, dried, pickled, or juiced. Cultivated populations are extensive, while wild relatives remain important for genetic diversity. It is domesticated.
+Game notes. Good clue: tropical orange-fleshed fruit.
+
+### Maple, sugar.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Sapindaceae > Acer > Acer saccharum.
+Profile. A deciduous tree native to northeastern North America. It grows in hardwood forests and produces winged seeds called samaras. Its sap is collected to make maple syrup, and its leaves turn bright colors in autumn. Wild populations are widespread but affected by climate and forest conditions. It is not domesticated.
+Game notes. Good clue: syrup tree with autumn leaves.
+
+### Marigold, African.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Tagetes > Tagetes erecta.
+Profile. A bright flowering plant native to Mexico and Central America and cultivated worldwide. It grows as an annual in gardens and produces large orange or yellow flower heads. It is used ornamentally and in cultural celebrations, and some forms provide pigments. Cultivated populations are widespread. It is ornamental and partly domesticated.
+Game notes. Good clue: orange garden flower.
+
+### Mint, spearmint.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Mentha > Mentha spicata.
+Profile. An aromatic perennial herb native to Europe and Asia and cultivated widely. It spreads by runners and can form dense patches in moist soil. Leaves contain menthol-like aromatic oils and are used in foods, teas, and household products. Cultivated and naturalized populations are widespread. It is domesticated or strongly cultivated.
+Game notes. Good clue: cooling aromatic herb.
+
+### Moss, common haircap.
+Phylogeny. Plantae > Bryophyta > Polytrichopsida > Polytrichales > Polytrichaceae > Polytrichum > Polytrichum commune.
+Profile. A moss found across many temperate and boreal regions. It grows in moist acidic soils, bog edges, heaths, and forest openings. It reproduces by spores and lacks true roots, flowers, and seeds. Wild populations are widespread in suitable habitat. It is not domesticated.
+Game notes. Good clue: seedless carpet plant with spore capsules.
+
+### Mustard, black.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica nigra.
+Profile. An annual plant native to parts of Europe, North Africa, and Asia and cultivated or naturalized elsewhere. It produces yellow flowers and small seeds rich in pungent mustard compounds. Leaves and seeds are used as foods and spices. Wild and naturalized populations are widespread. It is cultivated but not fully domesticated.
+Game notes. Good clue: plant with spicy seeds.
+
+
+## N.
+
+### Nasturtium, garden.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Tropaeolaceae > Tropaeolum > Tropaeolum majus.
+Profile. A trailing or climbing plant native to South America and cultivated worldwide. It grows quickly in gardens and produces round leaves and bright edible flowers. Leaves and flowers have a peppery flavor. Cultivated populations are common, and it can naturalize in mild climates. It is ornamental but not domesticated.
+Game notes. Good clue: peppery edible garden flower.
+
+### Nettle, stinging.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Urticaceae > Urtica > Urtica dioica.
+Profile. A perennial herb native across Europe, Asia, North Africa, and North America. It grows in nutrient-rich soils, wood edges, streambanks, and disturbed ground. Hollow stinging hairs inject irritating chemicals when touched. Wild populations are widespread, and the plant is used for food, fiber, and herbal products after proper handling. It is not domesticated.
+Game notes. Good clue: plant that stings on contact.
+
+### Nutmeg.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Magnoliales > Myristicaceae > Myristica > Myristica fragrans.
+Profile. An evergreen tree native to the Banda Islands of Indonesia and cultivated in tropical regions. It produces seeds used as nutmeg and a red aril used as mace. It grows in humid tropical climates and has separate male and female trees. Cultivated populations are common in suitable regions, while wild origin areas are more limited. It is domesticated or strongly cultivated.
+Game notes. Good clue: spice seed and mace from one fruit.
+
+
+## O.
+
+### Oak, English.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fagales > Fagaceae > Quercus > Quercus robur.
+Profile. A large deciduous tree native to Europe and western Asia. It grows in woodlands, hedgerows, parks, and pastures and can live for centuries. It produces acorns that feed birds, mammals, and insects. Wild populations are widespread, and the species supports many associated organisms. It is not domesticated.
+Game notes. Good clue: acorn tree.
+
+### Oat.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Avena > Avena sativa.
+Profile. A domesticated cereal grass grown in cool temperate regions. It produces grain in loose panicles rather than compact heads. The grain is used for oatmeal, animal feed, and cover cropping. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: cereal grain used for oatmeal.
+
+### Okra.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malvales > Malvaceae > Abelmoschus > Abelmoschus esculentus.
+Profile. A warm-climate crop likely domesticated in Africa or South Asia. It grows as an annual with hibiscus-like flowers and elongated edible pods. The pods contain mucilage that thickens stews and soups. Cultivated populations are widespread in tropical and warm temperate regions. It is domesticated.
+Game notes. Good clue: green pods that thicken gumbo.
+
+### Olive.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Oleaceae > Olea > Olea europaea.
+Profile. An evergreen tree native to the Mediterranean region and western Asia. It grows in dry, sunny climates and produces oil-rich fruits. Olive trees can live for very long periods and resprout after pruning or damage. Cultivated populations are extensive, and wild relatives persist in Mediterranean habitats. It is domesticated.
+Game notes. Good clue: Mediterranean oil fruit tree.
+
+### Onion.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Amaryllidaceae > Allium > Allium cepa.
+Profile. A domesticated bulb crop of ancient origin, probably from Central or western Asia. It stores energy in layered leaf bases that form the bulb. It produces pungent sulfur compounds released when cut. Cultivated populations are global, and true wild ancestors are uncertain. It is domesticated.
+Game notes. Good clue: layered pungent bulb.
+
+### Orange, sweet.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Rutaceae > Citrus > Citrus x sinensis.
+Profile. A cultivated citrus tree of hybrid origin and one of the world's major fruit crops. It grows in subtropical and tropical regions with mild winters. It produces sweet orange fruits with aromatic peel and juicy segments. Cultivated populations are global in suitable climates. It is domesticated.
+Game notes. Good clue: sweet orange citrus.
+
+### Orchid, moth.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Orchidaceae > Phalaenopsis > Phalaenopsis amabilis.
+Profile. An epiphytic orchid native to parts of Southeast Asia and northern Australia. It grows attached to trees rather than rooted in soil, absorbing water through specialized aerial roots. It produces long-lasting moth-like flowers and is a major parent of houseplant orchids. Cultivated populations are widespread. It is ornamental but not domesticated.
+Game notes. Good clue: common houseplant orchid.
+
+
+## P.
+
+### Palm, oil.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Arecales > Arecaceae > Elaeis > Elaeis guineensis.
+Profile. A tropical palm native to West and Central Africa and cultivated widely in humid tropical regions. It produces fruit bunches rich in palm oil and palm kernel oil. It grows best in hot, wet lowlands. Cultivated populations are extensive, while expansion can drive habitat loss if unmanaged. It is domesticated.
+Game notes. Good clue: palm grown for oil.
+
+### Papaya.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Caricaceae > Carica > Carica papaya.
+Profile. A fast-growing tropical fruit plant native to Mesoamerica and northern South America. It has a soft trunk, large lobed leaves, and melon-like fruits. It produces papain enzymes used in food and industry. Cultivated populations are widespread in the tropics and subtropics. It is domesticated.
+Game notes. Good clue: tropical melon-like fruit on a soft trunk.
+
+### Pea, garden.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fabales > Fabaceae > Pisum > Pisum sativum.
+Profile. A domesticated legume native to the Mediterranean and western Asian region. It climbs with tendrils and fixes nitrogen through root bacteria. Seeds and pods are eaten fresh, dried, or cooked. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: green seeds in pods.
+
+### Peach.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Prunus > Prunus persica.
+Profile. A deciduous fruit tree native to China and cultivated in temperate and subtropical regions. It produces fuzzy stone fruits with sweet flesh. It flowers in spring and requires pruning and pollination management in orchards. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: fuzzy stone fruit.
+
+### Peanut.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fabales > Fabaceae > Arachis > Arachis hypogaea.
+Profile. A domesticated legume native to South America and grown in warm regions worldwide. After flowering, stalks push developing pods underground, where the seeds mature. The seeds are eaten roasted, processed into paste, and pressed for oil. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: legume that fruits underground.
+
+### Pear.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Pyrus > Pyrus communis.
+Profile. A deciduous fruit tree native to Europe and western Asia and cultivated in temperate orchards. It produces pome fruits with sweet or gritty-textured flesh. Flowers are insect-pollinated, and many cultivars need compatible pollinizers. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: bell-shaped orchard fruit.
+
+### Peppermint.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Mentha > Mentha x piperita.
+Profile. A cultivated hybrid mint grown in moist temperate regions. It spreads by underground runners and produces strongly aromatic leaves. Menthol-rich oils are used in flavorings, teas, and medicinal products. Cultivated populations are widespread and mostly propagated vegetatively. It is domesticated or strongly cultivated.
+Game notes. Good clue: very cooling mint.
+
+### Pine, Scots.
+Phylogeny. Plantae > Pinophyta > Pinopsida > Pinales > Pinaceae > Pinus > Pinus sylvestris.
+Profile. An evergreen conifer native across Eurasia. It grows in boreal forests, mountains, heathlands, and sandy soils. It produces woody cones and needle-like leaves in pairs. Wild populations are widespread, and the tree is planted for timber. It is not domesticated.
+Game notes. Good clue: conifer with cones and needles.
+
+### Pineapple.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Bromeliaceae > Ananas > Ananas comosus.
+Profile. A tropical bromeliad domesticated in South America and cultivated worldwide. It grows as a rosette of spiny leaves and produces a multiple fruit formed from many fused flowers. It is commonly propagated from crowns, slips, and suckers. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: spiky tropical multiple fruit.
+
+### Pistachio.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Sapindales > Anacardiaceae > Pistacia > Pistacia vera.
+Profile. A small tree native to Central and western Asia and cultivated in dry warm regions. It produces edible seeds inside hard shells and outer hulls. It is drought-tolerant and usually requires separate male and female trees for nut production. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: green nut from a dryland tree.
+
+### Plum, European.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Prunus > Prunus domestica.
+Profile. A deciduous fruit tree cultivated across temperate regions. It produces smooth-skinned stone fruits that can be eaten fresh or dried as prunes. Its ancestry involves hybridization among wild Prunus relatives. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: stone fruit that can become a prune.
+
+### Poinsettia.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malpighiales > Euphorbiaceae > Euphorbia > Euphorbia pulcherrima.
+Profile. A shrub native to Mexico and Central America and cultivated widely as an ornamental. The red, white, or pink display comes from bracts rather than petals. It has milky sap and flowers in response to long nights. Cultivated populations are widespread. It is ornamental but not domesticated.
+Game notes. Good clue: holiday plant with red bracts.
+
+### Poppy, California.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Ranunculales > Papaveraceae > Eschscholzia > Eschscholzia californica.
+Profile. A wildflower native to western North America and cultivated in gardens. It grows in open, sunny, dry habitats and disturbed soils. It produces orange cup-shaped flowers and fine bluish foliage. Wild populations are widespread in suitable regions. It is not domesticated.
+Game notes. Good clue: orange western wildflower.
+
+### Potato.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Solanales > Solanaceae > Solanum > Solanum tuberosum.
+Profile. A domesticated tuber crop native to the Andes and now grown worldwide. It stores starch in underground stem tubers rather than roots. The green parts and sprouts contain toxic glycoalkaloids, while properly prepared tubers are a major food. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: edible underground tuber.
+
+### Pumpkin.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cucurbitales > Cucurbitaceae > Cucurbita > Cucurbita pepo.
+Profile. A domesticated squash species native to the Americas. It grows as a sprawling vine with large yellow flowers and hard-rinded fruits. Pumpkins, zucchini, and many summer squashes belong to this species, so the game should avoid cultivar-level splitting unless desired. Cultivated populations are widespread. It is domesticated.
+Game notes. Pair carefully with zucchini.
+
+
+## Q.
+
+### Quince.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Cydonia > Cydonia oblonga.
+Profile. A small fruit tree native to the Caucasus, Iran, and nearby regions and cultivated in temperate areas. It produces fragrant yellow pome fruits that are often cooked into preserves. The tree has showy flowers and tolerates dry conditions once established. Cultivated populations are widespread but less common than apples or pears. It is domesticated or strongly cultivated.
+Game notes. Good clue: fragrant yellow fruit usually cooked.
+
+### Quinoa.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Amaranthaceae > Chenopodium > Chenopodium quinoa.
+Profile. A domesticated grain-like crop from the Andean region of South America. It grows in highland fields and tolerates cool, dry, and salty conditions better than many crops. The edible seeds are rich in protein and protected by bitter saponins that are usually removed. Cultivated populations are widespread in the Andes and expanding elsewhere. It is domesticated.
+Game notes. Good clue: Andean seed crop.
+
+
+## R.
+
+### Radish.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Raphanus > Raphanus sativus.
+Profile. A domesticated root vegetable associated with Eurasian wild radish relatives. It grows quickly and stores water and nutrients in a crisp swollen root. Roots, leaves, flowers, and seed pods can be edible in different forms. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: spicy crisp root vegetable.
+
+### Raspberry, red.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Rubus > Rubus idaeus.
+Profile. A cane-forming shrub native to Europe and northern Asia and cultivated widely. It grows in woodland edges, clearings, and cool temperate gardens. It produces aggregate fruits made of many small drupelets. Cultivated populations are widespread, and wild populations are common in many regions. It is domesticated in crop forms.
+Game notes. Good clue: red berry from prickly canes.
+
+### Redwood, coast.
+Phylogeny. Plantae > Pinophyta > Pinopsida > Pinales > Cupressaceae > Sequoia > Sequoia sempervirens.
+Profile. A very tall evergreen conifer native to the foggy coastal belt of California and southwestern Oregon. It grows in moist forests where fog helps reduce drought stress. It can resprout from trunks and roots after damage. Wild populations are limited to a narrow region and are protected in remaining old-growth stands. It is not domesticated.
+Game notes. Good clue: tallest tree species.
+
+### Rice.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Oryza > Oryza sativa.
+Profile. A domesticated cereal grass of Asian origin and one of the world's major staple crops. It grows in flooded paddies or upland fields depending on the variety and farming system. The edible grain feeds billions of people. Cultivated populations are global in warm and temperate regions with adequate water. It is domesticated.
+Game notes. Good clue: staple grain from paddies.
+
+### Rose, dog rose.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Rosa > Rosa canina.
+Profile. A thorny shrub native to Europe, North Africa, and western Asia. It grows in hedgerows, scrub, and woodland edges. It produces pink or white flowers and red hips that feed wildlife and can be used in foods. Wild populations are widespread. It is not domesticated, though garden roses are heavily cultivated hybrids.
+Game notes. Use as the representative rose entry.
+
+### Rosemary.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Salvia > Salvia rosmarinus.
+Profile. An aromatic evergreen shrub native to the Mediterranean region. It grows in sunny dry habitats and has narrow resinous leaves. Leaves are used as a culinary herb, and flowers attract bees. Cultivated populations are widespread in gardens and farms. It is cultivated but not domesticated.
+Game notes. Good clue: piney Mediterranean herb.
+
+### Rye.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Secale > Secale cereale.
+Profile. A domesticated cereal grass from western Asia and nearby regions. It grows well in cool climates and poorer soils compared with many cereals. Grain is used for bread, animal feed, and cover cropping. Cultivated populations are widespread in temperate regions. It is domesticated.
+Game notes. Good clue: hardy cereal grain.
+
+
+## S.
+
+### Saffron crocus.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Iridaceae > Crocus > Crocus sativus.
+Profile. A cultivated autumn-flowering crocus of ancient hybrid origin. It grows from corms and produces purple flowers with red stigmas. Dried stigmas are the spice saffron, requiring many flowers for a small harvest. Cultivated populations are propagated vegetatively because the plant is sterile. It is domesticated.
+Game notes. Good clue: purple flower that makes saffron.
+
+### Sage, common.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Salvia > Salvia officinalis.
+Profile. An aromatic evergreen subshrub native to the Mediterranean region. It grows in dry sunny habitats and has gray-green leaves rich in essential oils. Leaves are used as a culinary and traditional herb. Cultivated populations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: gray-green savory herb.
+
+### Spinach.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Amaranthaceae > Spinacia > Spinacia oleracea.
+Profile. A domesticated leafy vegetable likely originating in western or central Asia. It grows best in cool seasons and bolts in heat or long days. Leaves are eaten fresh or cooked and are rich in pigments and minerals. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: leafy green vegetable.
+
+### Spruce, Norway.
+Phylogeny. Plantae > Pinophyta > Pinopsida > Pinales > Pinaceae > Picea > Picea abies.
+Profile. An evergreen conifer native to northern, central, and eastern Europe. It grows in cool forests and mountains and produces hanging cones. It is widely planted for timber, paper, and ornamental uses. Wild populations are widespread in native forests but affected by pests, storms, and climate stress in some regions. It is not domesticated.
+Game notes. Good clue: conifer often used as a Christmas tree.
+
+### Strawberry, garden.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Rosales > Rosaceae > Fragaria > Fragaria x ananassa.
+Profile. A cultivated hybrid fruit plant derived from American strawberry species. It grows as a low perennial with runners and white flowers. The red edible part is an enlarged receptacle with tiny true fruits on the surface. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: red fruit with seeds on the outside.
+
+### Sugarcane.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Saccharum > Saccharum officinarum.
+Profile. A tall tropical grass domesticated in New Guinea and nearby regions. It stores sucrose in thick stems that are crushed to produce sugar. It is usually propagated from stem cuttings. Cultivated populations are extensive in warm regions. It is domesticated.
+Game notes. Good clue: tall grass that stores sugar.
+
+### Sunflower.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Helianthus > Helianthus annuus.
+Profile. An annual plant native to North America and domesticated as an oilseed and ornamental crop. It grows tall stems and large flower heads made of many small flowers. Young flower heads can track the sun before maturity. Cultivated populations are widespread, and wild populations remain common in North America. It is domesticated in crop forms.
+Game notes. Good clue: tall yellow flower with edible seeds.
+
+### Sweet potato.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Solanales > Convolvulaceae > Ipomoea > Ipomoea batatas.
+Profile. A domesticated vine crop from tropical America. It stores starch in enlarged roots and produces trailing vines with morning-glory-like flowers. It is unrelated to the potato despite the name. Cultivated populations are widespread in tropical and warm temperate regions. It is domesticated.
+Game notes. Pair carefully with potato.
+
+### Sycamore, London plane.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Proteales > Platanaceae > Platanus > Platanus x acerifolia.
+Profile. A hybrid plane tree widely planted in cities and parks. It tolerates pollution, pruning, and compacted urban soils better than many trees. It has mottled peeling bark and ball-like seed clusters. Cultivated populations are widespread, and it is mainly ornamental. It is not domesticated.
+Game notes. Good clue: mottled-bark city tree.
+
+
+## T.
+
+### Taro.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Alismatales > Araceae > Colocasia > Colocasia esculenta.
+Profile. A tropical crop grown for starchy corms and edible leaves after proper cooking. It likely originated in Southeast Asia or nearby regions and is cultivated across the tropics. It grows well in wet soils and flooded fields. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: tropical starchy corm.
+
+### Tea.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Ericales > Theaceae > Camellia > Camellia sinensis.
+Profile. An evergreen shrub or small tree native to East and South Asia and cultivated in humid uplands and subtropics. Young leaves and buds are harvested to make green, black, oolong, white, and other teas. Processing method determines many tea types, not separate species. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: leaves used for tea.
+
+### Teak.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Tectona > Tectona grandis.
+Profile. A large deciduous tree native to South and Southeast Asia and planted in tropical timber plantations. It grows in seasonal forests and produces durable, oil-rich wood. Its large leaves and hard timber make it distinctive. Wild populations are reduced in parts of the native range, while plantations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: tropical hardwood tree.
+
+### Thyme.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Lamiales > Lamiaceae > Thymus > Thymus vulgaris.
+Profile. A low aromatic shrub native to the Mediterranean region. It grows in dry sunny soils and has tiny leaves rich in essential oils. Leaves and flowering tops are used as culinary herbs. Cultivated populations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: tiny-leaved Mediterranean herb.
+
+### Tomato.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Solanales > Solanaceae > Solanum > Solanum lycopersicum.
+Profile. A domesticated nightshade crop originating from western South America and domesticated in the Americas. It grows as a vine-like herb and produces fleshy berries used as vegetables in cooking. It benefits from warmth and pollination by vibration. Cultivated populations are global. It is domesticated.
+Game notes. Avoid cultivar-level answers such as cherry tomato or beefsteak.
+
+### Tulip, garden.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Liliales > Liliaceae > Tulipa > Tulipa gesneriana.
+Profile. A bulb-forming flowering plant long cultivated in Eurasia and Europe. It grows from underground bulbs and produces showy spring flowers. Garden tulips involve complex cultivated lineages, and this species is a practical representative anchor. Cultivated populations are widespread. It is ornamental and domesticated in garden forms.
+Game notes. Good clue: spring bulb flower famous in the Netherlands.
+
+### Turmeric.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Zingiberales > Zingiberaceae > Curcuma > Curcuma longa.
+Profile. A tropical herbaceous plant domesticated in South Asia and grown for its rhizome. It grows leafy shoots from underground rhizomes in warm humid climates. The rhizome contains curcumin pigments and is used as a spice, dye, and traditional ingredient. Cultivated populations are widespread. It is domesticated.
+Game notes. Good clue: yellow-orange spice rhizome.
+
+### Turnip.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Brassica > Brassica rapa.
+Profile. A domesticated root vegetable in the mustard family. It is grown for a swollen root and edible greens. The species also includes other crop forms, so game entries should avoid cultivar-level splitting unless intentional. Cultivated populations are widespread. It is domesticated.
+Game notes. Pair carefully with radish and beetroot.
+
+
+## U.
+
+### Ube, purple yam.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Dioscoreales > Dioscoreaceae > Dioscorea > Dioscorea alata.
+Profile. A tropical vine crop native to Southeast Asia and cultivated for purple or white starchy tubers. It climbs supports and stores energy underground. Purple forms are used in desserts and other foods. Cultivated populations are widespread in tropical regions. It is domesticated.
+Game notes. Good clue: purple yam used in desserts.
+
+### Umbrella tree.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Apiales > Araliaceae > Schefflera > Schefflera actinophylla.
+Profile. A tropical tree native to Australia, New Guinea, and Java and cultivated as an ornamental. It has radiating leaflets that resemble umbrella spokes. It produces large red flower spikes that attract birds and insects. It is planted widely and can become invasive in some warm regions. It is not domesticated.
+Game notes. Good clue: houseplant-like tree with umbrella leaves.
+
+
+## V.
+
+### Vanilla.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Orchidaceae > Vanilla > Vanilla planifolia.
+Profile. A climbing orchid native to Mexico and Central America and cultivated in tropical regions. It grows on supports with aerial roots and produces green pods after pollination. Cured pods provide vanilla flavor, and hand-pollination is common outside its native pollinator range. Cultivated populations are widespread in suitable climates. It is domesticated or strongly cultivated.
+Game notes. Good clue: flavoring from an orchid pod.
+
+### Venus flytrap.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Caryophyllales > Droseraceae > Dionaea > Dionaea muscipula.
+Profile. A carnivorous plant native to wet savannas of North and South Carolina in the United States. It photosynthesizes but traps insects to gain nutrients in poor soils. Its modified leaves snap shut when trigger hairs are touched repeatedly. Wild populations are limited and threatened by habitat loss and illegal collection. It is cultivated but not domesticated.
+Game notes. Good clue: snapping carnivorous plant.
+
+### Violet, sweet.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malpighiales > Violaceae > Viola > Viola odorata.
+Profile. A low perennial native to Europe and western Asia and cultivated in gardens. It grows in shady woods, hedgerows, and lawns. It produces fragrant purple flowers and can spread by runners and seeds. Wild populations are widespread in suitable habitats. It is not domesticated.
+Game notes. Good clue: small fragrant purple flower.
+
+
+## W.
+
+### Walnut, English.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Fagales > Juglandaceae > Juglans > Juglans regia.
+Profile. A deciduous nut tree native from southeastern Europe through Central Asia and cultivated widely. It produces edible seeds inside hard shells and green husks. The wood is also valued for furniture and craft uses. Cultivated populations are widespread, and wild populations persist in parts of the native range. It is domesticated or strongly cultivated.
+Game notes. Good clue: edible nut tree with valuable wood.
+
+### Watercress.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Brassicales > Brassicaceae > Nasturtium > Nasturtium officinale.
+Profile. A semi-aquatic plant native to Europe and Asia and introduced widely. It grows in streams, springs, and wet ditches with clean moving water. Its peppery leaves are eaten as a salad green. Wild and cultivated populations are widespread, but harvesting from unsafe water can be risky. It is cultivated but not domesticated.
+Game notes. Good clue: peppery stream plant.
+
+### Waterlily, white.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Nymphaeales > Nymphaeaceae > Nymphaea > Nymphaea alba.
+Profile. An aquatic plant native to Europe, North Africa, and parts of western Asia. It roots in pond or lake mud and floats round leaves on the water surface. White flowers open above the water and support aquatic insects. Wild populations are widespread in suitable still or slow water. It is not domesticated.
+Game notes. Good clue: floating pond flower.
+
+### Watermelon.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cucurbitales > Cucurbitaceae > Citrullus > Citrullus lanatus.
+Profile. A domesticated vine crop native to Africa and cultivated worldwide in warm regions. It sprawls along the ground and produces large watery fruits. The fruit helps store water and sugars, and seeds are also edible in many cultures. Cultivated populations are global. It is domesticated.
+Game notes. Good clue: large striped summer melon.
+
+### Wheat, bread wheat.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Triticum > Triticum aestivum.
+Profile. A domesticated cereal grass originating from ancient hybridization in western Asia. It produces grain used for flour, bread, pasta-like foods, and animal feed. It is one of the world's most important staple crops. Cultivated populations are global and depend on human planting. It is domesticated.
+Game notes. Good clue: grain used for bread flour.
+
+### Willow, white.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Malpighiales > Salicaceae > Salix > Salix alba.
+Profile. A deciduous tree native to Europe and western and central Asia. It grows along rivers, wetlands, and floodplains and roots readily from broken branches. It has narrow leaves and flexible twigs used historically for weaving. Wild populations are widespread in suitable wet habitats. It is not domesticated.
+Game notes. Good clue: riverside tree with flexible branches.
+
+
+## X.
+
+### Xanthorrhoea, grass tree.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Asphodelaceae > Xanthorrhoea > Xanthorrhoea australis.
+Profile. A slow-growing plant native to southeastern Australia. It has a trunk-like stem, a crown of long grass-like leaves, and tall flowering spikes after favorable conditions or fire. It survives in dry sclerophyll habitats and is adapted to fire-prone landscapes. Wild populations are regional and vulnerable to habitat disturbance and root disease in some areas. It is not domesticated.
+Game notes. Useful for the difficult X slot.
+
+### Xanthosoma, malanga.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Alismatales > Araceae > Xanthosoma > Xanthosoma sagittifolium.
+Profile. A tropical aroid crop native to the Americas and cultivated for starchy corms and leaves. It grows in warm humid regions and has large arrow-shaped leaves. The corms and leaves require proper cooking because raw tissues can contain irritating calcium oxalate crystals. Cultivated populations are widespread in tropical regions. It is domesticated or strongly cultivated.
+Game notes. Good clue: tropical aroid with edible corms.
+
+
+## Y.
+
+### Yam, white.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Dioscoreales > Dioscoreaceae > Dioscorea > Dioscorea rotundata.
+Profile. A twining vine crop native to West Africa and cultivated for large starchy tubers. It grows in tropical climates and often needs stakes or mounds. Tubers are a major staple food in parts of West Africa. Cultivated populations are widespread in tropical agriculture. It is domesticated.
+Game notes. Pair carefully with sweet potato and ube.
+
+### Yarrow.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Achillea > Achillea millefolium.
+Profile. A perennial herb native across temperate regions of the Northern Hemisphere. It grows in meadows, roadsides, grasslands, and disturbed ground. It has finely divided leaves and flat-topped clusters of small white or pinkish flower heads. Wild populations are widespread. It is not domesticated.
+Game notes. Good clue: feathery leaves and flat white flower clusters.
+
+### Yew, English.
+Phylogeny. Plantae > Pinophyta > Pinopsida > Pinales > Taxaceae > Taxus > Taxus baccata.
+Profile. An evergreen conifer native to Europe, North Africa, and western Asia. It grows in woods, churchyards, and hedges and can live for many centuries. Most parts are toxic, while the red fleshy aril around the seed is a notable exception but the seed remains dangerous. Wild populations are widespread but regionally affected by browsing and habitat change. It is not domesticated.
+Game notes. Good clue: ancient poisonous evergreen.
+
+### Yucca, soapweed.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Asparagales > Asparagaceae > Yucca > Yucca glauca.
+Profile. A drought-tolerant plant native to central North America. It grows in plains, prairies, and dry open habitats with stiff sword-like leaves. It has a specialized pollination relationship with yucca moths. Wild populations are widespread in suitable dry habitats. It is not domesticated.
+Game notes. Good clue: desert-like plant pollinated by a moth.
+
+
+## Z.
+
+### Zinnia.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Asterales > Asteraceae > Zinnia > Zinnia elegans.
+Profile. An annual flowering plant native to Mexico and cultivated widely in gardens. It grows in sunny warm conditions and produces colorful daisy-like flower heads. It attracts butterflies and other pollinators. Cultivated populations are widespread, while wild relatives remain in native regions. It is ornamental but not domesticated.
+Game notes. Good clue: bright summer garden flower.
+
+### Zoysia grass.
+Phylogeny. Plantae > Magnoliophyta > Liliopsida > Poales > Poaceae > Zoysia > Zoysia japonica.
+Profile. A warm-season grass native to East Asia and cultivated for turf. It spreads by rhizomes and stolons, forming dense lawns that tolerate heat and wear. It grows slowly compared with some turf grasses but creates a durable mat. Cultivated and naturalized populations are widespread. It is cultivated but not domesticated.
+Game notes. Good clue: tough warm-season lawn grass.
+
+### Zucchini.
+Phylogeny. Plantae > Magnoliophyta > Magnoliopsida > Cucurbitales > Cucurbitaceae > Cucurbita > Cucurbita pepo.
+Profile. A domesticated summer squash in the same species as many pumpkins. It grows as a sprawling or bushy vine with large yellow flowers. The fruits are harvested immature while the rind is still tender. Cultivated populations are widespread. It is domesticated.
+Game notes. Pair carefully with pumpkin.

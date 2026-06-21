@@ -1,0 +1,11 @@
+{
+  "appId": "com.cwu.apgg",
+  "appName": "APGG",
+  "webDir": "www",
+  "server": {
+    "_comment": "Set url to YOUR PC's Tailscale (or LAN) IP + the server port. Find it with `tailscale ip -4`. Then copy this file to capacitor.config.json.",
+    "url": "http://100.64.0.1:3100",
+    "cleartext": true,
+    "errorPath": "error.html"
+  }
+}

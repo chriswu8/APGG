@@ -1,0 +1,816 @@
+Animal Guessing Game Catalog v1
+===============================
+
+Scope.
+This catalog is a curated common-name set for an animal guessing game. It does not attempt to list all known animal species, because modern species catalogs include millions of animal species and many groups are still being revised. Broad answers such as frog, spider, snake, and shark use one representative species as the phylogenetic anchor.
+Taxonomy is a game-ready anchor, not a final scientific authority. Validate production data against current taxonomic databases before release.
+Population details use qualitative language when precise global counts are unavailable.
+
+Entry format.
+Common name.
+Phylogeny. General category > specific category > genus > species.
+Profile. Range and habitat. Diet or nutrition. Habits and life cycle. Interesting facts. Population and domestication or cultivation status.
+Game notes. Difficulty, clue style, and similar answers to avoid confusing.
+
+
+## A.
+
+### Aardvark.
+Phylogeny. Animalia > Chordata > Mammalia > Tubulidentata > Orycteropodidae > Orycteropus > Orycteropus afer.
+Profile. A nocturnal mammal from sub-Saharan Africa. It lives in burrows and eats mostly ants and termites, using strong claws to open insect nests. It is solitary, secretive, and important for soil turnover because its digging creates shelters used by other animals. Wild population totals are not well known across the full range. It is not domesticated.
+Game notes. Good clue: nighttime digger with a long snout.
+
+### African wild dog.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Canidae > Lycaon > Lycaon pictus.
+Profile. A social canid found in fragmented parts of sub-Saharan Africa. It hunts antelope and other medium-sized prey through coordinated pack chases. It has large rounded ears, a patchy coat, and strong social bonds around pups and pack members. Populations are threatened by habitat fragmentation, disease, and conflict with humans. It is not domesticated.
+Game notes. Good clue: painted pack hunter.
+
+### Albatross, wandering.
+Phylogeny. Animalia > Chordata > Aves > Procellariiformes > Diomedeidae > Diomedea > Diomedea exulans.
+Profile. A huge seabird of the Southern Ocean. It feeds on squid, fish, and carrion while traveling long distances over open water. It has one of the largest wingspans of any living bird and can glide for hours with little wing flapping. Populations face pressure from longline fishing and plastic pollution. It is not domesticated.
+Game notes. Good clue: giant ocean glider.
+
+### Alligator, American.
+Phylogeny. Animalia > Chordata > Reptilia > Crocodylia > Alligatoridae > Alligator > Alligator mississippiensis.
+Profile. A large reptile of freshwater wetlands in the southeastern United States. It eats fish, turtles, birds, mammals, and carrion as an ambush predator. It helps shape wetland habitats by digging alligator holes that hold water during dry periods. Populations recovered strongly after historic overhunting and legal protection. It is not domesticated.
+Game notes. Pair carefully with crocodile.
+
+### Alpaca.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Vicugna > Vicugna pacos.
+Profile. A domesticated South American camelid descended from vicuna-like ancestors. It eats grasses, hay, and highland vegetation and is kept mainly for soft fiber. It is social, herd-forming, and adapted to cool Andean conditions. Domestic populations are common in South America and increasingly common on farms elsewhere. It is domesticated.
+Game notes. Pair carefully with llama.
+
+### Ant, black garden.
+Phylogeny. Animalia > Arthropoda > Insecta > Hymenoptera > Formicidae > Lasius > Lasius niger.
+Profile. A small social insect common across Europe and parts of Asia, with introductions elsewhere. Colonies eat sugary liquids, small invertebrates, and honeydew from aphids. Workers build nests in soil, under stones, and near human structures. It is abundant in many human-altered habitats. It is not domesticated.
+Game notes. Good clue: tiny colony builder.
+
+### Anteater, giant.
+Phylogeny. Animalia > Chordata > Mammalia > Pilosa > Myrmecophagidae > Myrmecophaga > Myrmecophaga tridactyla.
+Profile. A long-snouted mammal from Central and South American grasslands, savannas, and forests. It eats ants and termites with a long sticky tongue. It is mostly solitary and relies heavily on smell because its eyesight is poor. Populations are pressured by habitat loss, road deaths, and fire. It is not domesticated.
+Game notes. Good clue: insect eater with a tongue longer than its face.
+
+### Armadillo, nine-banded.
+Phylogeny. Animalia > Chordata > Mammalia > Cingulata > Dasypodidae > Dasypus > Dasypus novemcinctus.
+Profile. A small armored mammal native to the Americas. It eats insects, grubs, worms, small vertebrates, fruit, and carrion. It digs burrows and often gives birth to genetically identical quadruplets. It is widespread in many warm habitats and has expanded its range in North America. It is not domesticated.
+Game notes. Good clue: armored burrower.
+
+### Axolotl.
+Phylogeny. Animalia > Chordata > Amphibia > Urodela > Ambystomatidae > Ambystoma > Ambystoma mexicanum.
+Profile. A fully aquatic salamander native to lakes and canals around Mexico City, especially Xochimilco. It eats worms, insects, small fish, and other aquatic prey. It is famous for retaining juvenile traits into adulthood and regenerating limbs. Wild populations are highly threatened, while captive axolotls are common. It is captive-bred but not truly domesticated.
+Game notes. Good clue: smiling aquatic salamander.
+
+
+## B.
+
+### Baboon, olive.
+Phylogeny. Animalia > Chordata > Mammalia > Primates > Cercopithecidae > Papio > Papio anubis.
+Profile. A social monkey found across parts of sub-Saharan Africa. It lives in troops and eats fruits, seeds, grasses, insects, and small animals. It adapts well to savannas, woodlands, and human-edge habitats. It is intelligent, vocal, and highly social. It is not domesticated.
+Game notes. Good clue: large troop-living monkey.
+
+### Badger, European.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Mustelidae > Meles > Meles meles.
+Profile. A burrowing mammal found across much of Europe and parts of western Asia. It eats earthworms, insects, fruit, roots, small mammals, and carrion. It lives in underground tunnel systems called setts and is mostly nocturnal. Populations are regionally variable but broadly widespread. It is not domesticated.
+Game notes. Good clue: striped-face burrower.
+
+### Bat, little brown.
+Phylogeny. Animalia > Chordata > Mammalia > Chiroptera > Vespertilionidae > Myotis > Myotis lucifugus.
+Profile. A small insect-eating bat native to North America. It hunts at night using echolocation and roosts in caves, trees, buildings, and mines. Many populations declined sharply because of white-nose syndrome. It is not domesticated.
+Game notes. Good clue: flying mammal that echolocates.
+
+### Bear, brown.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Ursidae > Ursus > Ursus arctos.
+Profile. A large omnivore found in North America, Europe, and Asia. It eats berries, roots, insects, fish, carrion, and mammals. It is usually solitary and can enter winter dormancy in colder regions. Population health varies widely by region. It is not domesticated.
+Game notes. Pair carefully with polar bear and panda.
+
+### Beaver, North American.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Castoridae > Castor > Castor canadensis.
+Profile. A semi-aquatic rodent native to North America. It eats bark, twigs, leaves, and aquatic plants. It builds dams and lodges, creating wetlands that support many other species. Populations recovered after heavy historic trapping. It is not domesticated.
+Game notes. Good clue: dam-building rodent.
+
+### Bee, western honey.
+Phylogeny. Animalia > Arthropoda > Insecta > Hymenoptera > Apidae > Apis > Apis mellifera.
+Profile. A social bee native to Europe, Africa, and western Asia and now managed worldwide. It feeds on nectar and pollen, makes honey, and pollinates many wild and cultivated plants. Colonies include a queen, workers, and drones. It is managed by humans and can be considered semi-domesticated.
+Game notes. Good clue: honey-making pollinator.
+
+### Bison, American.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Bison > Bison bison.
+Profile. A large grazing mammal of North American grasslands. It eats grasses and sedges and lives in herds. It was once drastically reduced by hunting and habitat loss, then partially recovered through conservation and ranching. It is not domesticated, though some animals are ranched.
+Game notes. Pair carefully with buffalo.
+
+### Blue whale.
+Phylogeny. Animalia > Chordata > Mammalia > Cetacea > Balaenopteridae > Balaenoptera > Balaenoptera musculus.
+Profile. The largest known living animal, found in oceans worldwide. It feeds mainly on krill by filter-feeding through baleen plates. It migrates between feeding and breeding areas and communicates with low-frequency calls. Populations remain below pre-whaling levels. It is not domesticated.
+Game notes. Good clue: largest animal on Earth.
+
+### Boar, wild.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Suidae > Sus > Sus scrofa.
+Profile. A wild pig native to Europe, Asia, and North Africa, with introduced populations elsewhere. It eats roots, tubers, acorns, fruit, insects, eggs, carrion, and crops. It is strong, adaptable, and often active at night near humans. It is the ancestor of domestic pigs but is not domesticated itself.
+Game notes. Pair carefully with domestic pig.
+
+### Butterfly, monarch.
+Phylogeny. Animalia > Arthropoda > Insecta > Lepidoptera > Nymphalidae > Danaus > Danaus plexippus.
+Profile. A migratory butterfly found across North America and other regions. Adults drink nectar, and larvae feed mainly on milkweed. It is famous for long-distance migration and orange-and-black warning coloration. Populations are affected by habitat loss, pesticide exposure, and climate pressures. It is not domesticated.
+Game notes. Good clue: orange butterfly that migrates.
+
+
+## C.
+
+### Camel, dromedary.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Camelus > Camelus dromedarius.
+Profile. A one-humped camel associated with North Africa, the Middle East, and arid parts of Asia. It eats desert plants and tolerates heat, drought, and long travel. Most living dromedaries are domesticated or feral rather than wild. It is domesticated.
+Game notes. Pair carefully with two-humped Bactrian camel.
+
+### Capybara.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Caviidae > Hydrochoerus > Hydrochoerus hydrochaeris.
+Profile. The largest living rodent, native to South America. It lives near rivers, wetlands, and marshes and eats grasses and aquatic plants. It is highly social, swims well, and often rests in water to avoid predators and heat. It is not domesticated.
+Game notes. Good clue: giant social rodent that loves water.
+
+### Caribou, reindeer.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Cervidae > Rangifer > Rangifer tarandus.
+Profile. A northern deer found across Arctic and subarctic regions of North America, Europe, and Asia. It eats lichens, grasses, sedges, leaves, and shrubs. Many populations migrate long distances, and both sexes can grow antlers. Some Eurasian herds are domesticated or semi-domesticated, while many wild populations are not.
+Game notes. Good clue: antlered Arctic traveler.
+
+### Cat, domestic.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Felis > Felis catus.
+Profile. A small carnivorous mammal kept worldwide as a companion animal. It descends from wildcats and eats meat, though pet diets are human-provided. It is crepuscular, territorial, agile, and skilled at hunting. It is domesticated.
+Game notes. Easy warm-up animal.
+
+### Cheetah.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Acinonyx > Acinonyx jubatus.
+Profile. A fast-running cat found mainly in parts of Africa, with a small remnant population in Iran. It hunts antelope and other small to medium prey by sprinting in open habitats. It has a light build, long legs, and partly non-retractable claws. It is not domesticated.
+Game notes. Good clue: fastest land animal.
+
+### Chicken.
+Phylogeny. Animalia > Chordata > Aves > Galliformes > Phasianidae > Gallus > Gallus gallus.
+Profile. A domesticated bird derived mainly from the red junglefowl of South and Southeast Asia. It eats seeds, insects, plants, and human-provided feed. It is one of the most numerous domesticated animals in the world and is kept for eggs, meat, and companionship. It is domesticated.
+Game notes. Easy warm-up animal.
+
+### Chimpanzee.
+Phylogeny. Animalia > Chordata > Mammalia > Primates > Hominidae > Pan > Pan troglodytes.
+Profile. A great ape from tropical forests and woodland mosaics of central and western Africa. It eats fruit, leaves, seeds, insects, and sometimes meat. It uses tools, forms complex social groups, and shows learned local behaviors. It is not domesticated.
+Game notes. Good clue: tool-using great ape.
+
+### Clownfish, ocellaris.
+Phylogeny. Animalia > Chordata > Actinopterygii > Perciformes > Pomacentridae > Amphiprion > Amphiprion ocellaris.
+Profile. A small reef fish from the Indo-Pacific. It eats algae, plankton, and small invertebrates. It often lives among sea anemone tentacles, and its mucus helps protect it from anemone stings. It is common in aquariums but not domesticated.
+Game notes. Good clue: orange reef fish that lives with anemones.
+
+### Cow, domestic cattle.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Bos > Bos taurus.
+Profile. A domesticated bovine kept worldwide for milk, meat, labor, hides, and cultural uses. It eats grasses and other plant material and digests food through a multi-chambered stomach. It is a herd animal and depends heavily on human management in domestic settings. It is domesticated.
+Game notes. Easy warm-up animal.
+
+### Crab, blue.
+Phylogeny. Animalia > Arthropoda > Malacostraca > Decapoda > Portunidae > Callinectes > Callinectes sapidus.
+Profile. A swimming crab native to the western Atlantic and Gulf of Mexico. It eats bivalves, small fish, plant material, detritus, and carrion. It uses paddle-shaped rear legs for swimming and is important in coastal food webs. It is heavily harvested but not domesticated.
+Game notes. Good clue: sideways-walking crustacean.
+
+### Crocodile, Nile.
+Phylogeny. Animalia > Chordata > Reptilia > Crocodylia > Crocodylidae > Crocodylus > Crocodylus niloticus.
+Profile. A large aquatic reptile found across much of sub-Saharan Africa and parts of Madagascar. It eats fish, birds, reptiles, and mammals. It is an ambush predator with powerful jaws and unusually strong parental care for a reptile. It is not domesticated.
+Game notes. Pair carefully with alligator.
+
+
+## D.
+
+### Deer, red.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Cervidae > Cervus > Cervus elaphus.
+Profile. A large deer native to Europe, western Asia, and parts of North Africa, with introduced populations elsewhere. It grazes and browses on grasses, leaves, shoots, and bark. Males grow antlers and compete during the rut. It is not domesticated.
+Game notes. Good clue: antlered forest and grassland browser.
+
+### Dog, domestic.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Canidae > Canis > Canis familiaris.
+Profile. A domesticated canid kept worldwide for companionship, work, herding, guarding, detection, and service roles. It eats meat-based and omnivorous human-provided diets. It descends from wolf-like ancestors and has been selectively bred for many behaviors and body forms. It is domesticated.
+Game notes. Avoid breed-level answers.
+
+### Dolphin, bottlenose.
+Phylogeny. Animalia > Chordata > Mammalia > Cetacea > Delphinidae > Tursiops > Tursiops truncatus.
+Profile. A marine mammal found in warm and temperate seas worldwide. It eats fish, squid, and crustaceans and uses echolocation to hunt and navigate. It is intelligent, social, and often lives in fluid groups. It is not domesticated.
+Game notes. Good clue: smart ocean mammal with echolocation.
+
+### Donkey.
+Phylogeny. Animalia > Chordata > Mammalia > Perissodactyla > Equidae > Equus > Equus asinus.
+Profile. A domesticated equid descended from African wild asses. It eats grasses, shrubs, and hay and is adapted to dry environments. It is used for transport, farm work, guarding livestock, and companionship. It is domesticated.
+Game notes. Pair carefully with horse and mule.
+
+### Dragonfly, emperor.
+Phylogeny. Animalia > Arthropoda > Insecta > Odonata > Aeshnidae > Anax > Anax imperator.
+Profile. A large dragonfly found across Europe, Africa, and parts of Asia. Adults hunt flying insects, while aquatic larvae prey on small water animals. It is a fast, agile flier often seen around ponds and lakes. It is not domesticated.
+Game notes. Good clue: fast insect with four clear wings.
+
+### Duck, mallard.
+Phylogeny. Animalia > Chordata > Aves > Anseriformes > Anatidae > Anas > Anas platyrhynchos.
+Profile. A dabbling duck native across the Northern Hemisphere and introduced elsewhere. It eats aquatic plants, seeds, insects, and small invertebrates. It often feeds by tipping forward in shallow water. Domestic ducks largely descend from mallards, but wild mallards are not domesticated.
+Game notes. Good clue: green-headed pond bird.
+
+
+## E.
+
+### Eagle, bald.
+Phylogeny. Animalia > Chordata > Aves > Accipitriformes > Accipitridae > Haliaeetus > Haliaeetus leucocephalus.
+Profile. A large fish-eating raptor native to North America. It lives near coasts, lakes, and rivers and also scavenges carrion. It builds enormous nests and recovered after pesticide bans and legal protection. It is not domesticated.
+Game notes. Good clue: white-headed raptor of North America.
+
+### Echidna, short-beaked.
+Phylogeny. Animalia > Chordata > Mammalia > Monotremata > Tachyglossidae > Tachyglossus > Tachyglossus aculeatus.
+Profile. An egg-laying mammal found in Australia and New Guinea. It eats ants and termites using a long sticky tongue. It has spines, strong digging claws, and a low-energy lifestyle. It is not domesticated.
+Game notes. Good clue: spiny mammal that lays eggs.
+
+### Eel, European.
+Phylogeny. Animalia > Chordata > Actinopterygii > Anguilliformes > Anguillidae > Anguilla > Anguilla anguilla.
+Profile. A migratory fish native to Europe, North Africa, and western Asia. It lives in freshwater and coastal habitats, then migrates to the Sargasso Sea to spawn. It eats fish, invertebrates, and carrion. Wild populations have declined severely. It is not domesticated.
+Game notes. Good clue: snake-shaped fish with a mysterious migration.
+
+### Elephant, African savanna.
+Phylogeny. Animalia > Chordata > Mammalia > Proboscidea > Elephantidae > Loxodonta > Loxodonta africana.
+Profile. The largest living land animal, found in sub-Saharan African savannas, woodlands, and grasslands. It eats grasses, leaves, bark, fruit, and branches. It is highly social, matriarchal, intelligent, and important for shaping habitats. It is not domesticated.
+Game notes. Good clue: giant tusked mammal with a trunk.
+
+### Emu.
+Phylogeny. Animalia > Chordata > Aves > Casuariiformes > Dromaiidae > Dromaius > Dromaius novaehollandiae.
+Profile. A large flightless bird native to Australia. It eats seeds, fruits, flowers, insects, and shoots. It runs quickly, travels widely, and males incubate the eggs. It is farmed in some places but not broadly domesticated.
+Game notes. Pair carefully with ostrich.
+
+
+## F.
+
+### Falcon, peregrine.
+Phylogeny. Animalia > Chordata > Aves > Falconiformes > Falconidae > Falco > Falco peregrinus.
+Profile. A raptor found on every continent except Antarctica. It eats mostly birds and hunts with high-speed dives called stoops. It recovered in many places after pesticide-related declines. It is used in falconry but not domesticated.
+Game notes. Good clue: diving bird of prey.
+
+### Ferret.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Mustelidae > Mustela > Mustela furo.
+Profile. A domesticated mustelid related to polecats. It eats meat and is curious, flexible, and burrow-oriented. People keep ferrets as pets and historically used them to hunt rabbits. It is domesticated.
+Game notes. Pair carefully with weasel.
+
+### Flamingo, greater.
+Phylogeny. Animalia > Chordata > Aves > Phoenicopteriformes > Phoenicopteridae > Phoenicopterus > Phoenicopterus roseus.
+Profile. A tall wading bird found in parts of Africa, southern Europe, the Middle East, and South Asia. It filter-feeds on algae, small crustaceans, and invertebrates in shallow lakes and lagoons. Pink coloration comes from pigments in its food. It is not domesticated.
+Game notes. Good clue: pink bird that stands in shallow water.
+
+### Fox, red.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Canidae > Vulpes > Vulpes vulpes.
+Profile. A highly adaptable canid found across the Northern Hemisphere and introduced to Australia. It eats rodents, rabbits, birds, insects, fruit, and carrion. It is mostly nocturnal or crepuscular near humans. It is not domesticated, though captive-bred tame lines exist.
+Game notes. Good clue: clever red canid with a bushy tail.
+
+### Frog, American bullfrog.
+Phylogeny. Animalia > Chordata > Amphibia > Anura > Ranidae > Lithobates > Lithobates catesbeianus.
+Profile. A large frog native to eastern North America and introduced elsewhere. It lives near ponds, lakes, and marshes and eats insects, fish, other frogs, small birds, and small mammals. It has a deep call and can become invasive outside its native range. It is not domesticated.
+Game notes. Use as the representative frog entry.
+
+
+## G.
+
+### Gazelle, Thomson's.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Eudorcas > Eudorcas thomsonii.
+Profile. A small antelope of East African grasslands. It grazes on grasses and herbs and lives in herds. It is fast, alert, and often hunted by cheetahs and other predators. It is not domesticated.
+Game notes. Good clue: small fast antelope.
+
+### Gecko, tokay.
+Phylogeny. Animalia > Chordata > Reptilia > Squamata > Gekkonidae > Gekko > Gekko gecko.
+Profile. A colorful lizard native to South and Southeast Asia. It eats insects and small vertebrates and often climbs walls using specialized toe pads. It is known for a loud call that sounds like its name. It is kept in captivity but not domesticated.
+Game notes. Good clue: wall-climbing lizard with sticky feet.
+
+### Giraffe.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Giraffidae > Giraffa > Giraffa camelopardalis.
+Profile. A long-necked herbivore found in African savannas and woodlands. It browses on leaves, flowers, and shoots, especially from acacia trees. It has a long tongue, a high blood-pressure system, and horn-like ossicones. It is not domesticated.
+Game notes. Good clue: tallest land animal.
+
+### Goat, domestic.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Capra > Capra hircus.
+Profile. A domesticated herbivore kept worldwide for milk, meat, fiber, hides, and land management. It eats grasses, leaves, shrubs, and many browse plants. It is agile, social, and good at climbing. It is domesticated.
+Game notes. Easy warm-up animal.
+
+### Goose, Canada.
+Phylogeny. Animalia > Chordata > Aves > Anseriformes > Anatidae > Branta > Branta canadensis.
+Profile. A large waterbird native to North America and introduced to other regions. It eats grasses, aquatic plants, grains, and seeds. It forms pairs, migrates in many populations, and often adapts to parks and golf courses. It is not domesticated.
+Game notes. Pair carefully with duck and swan.
+
+### Gorilla, western.
+Phylogeny. Animalia > Chordata > Mammalia > Primates > Hominidae > Gorilla > Gorilla gorilla.
+Profile. A great ape found in central and western African forests. It eats leaves, stems, fruit, and some insects. It lives in social groups often led by a silverback male. Populations face threats from habitat loss, disease, and hunting. It is not domesticated.
+Game notes. Good clue: largest great ape.
+
+### Guinea pig.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Caviidae > Cavia > Cavia porcellus.
+Profile. A domesticated rodent originally from the Andes region of South America. It eats grasses, hay, vegetables, and pellets in captivity. It is social, vocal, and kept as a pet and, in some cultures, as livestock. It is domesticated.
+Game notes. Good clue: small squeaking pet rodent.
+
+
+## H.
+
+### Hamster, golden.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Cricetidae > Mesocricetus > Mesocricetus auratus.
+Profile. A small rodent native to Syria and nearby areas. It eats seeds, grains, plants, and small insects. It stores food in cheek pouches and is often solitary. It is widely kept as a pet but has a restricted wild range. It is domesticated or semi-domesticated in captivity.
+Game notes. Good clue: tiny pet with cheek pouches.
+
+### Hare, European.
+Phylogeny. Animalia > Chordata > Mammalia > Lagomorpha > Leporidae > Lepus > Lepus europaeus.
+Profile. A fast-running lagomorph native to Europe and parts of western Asia. It eats grasses, herbs, crops, twigs, and bark. It lives mostly above ground and relies on speed instead of burrows. It is not domesticated.
+Game notes. Pair carefully with rabbit.
+
+### Hedgehog, European.
+Phylogeny. Animalia > Chordata > Mammalia > Eulipotyphla > Erinaceidae > Erinaceus > Erinaceus europaeus.
+Profile. A spiny insectivore found across western and central Europe. It eats beetles, worms, slugs, caterpillars, and other small animals. It is mostly nocturnal and curls into a ball when threatened. It is not domesticated.
+Game notes. Good clue: small spiky garden mammal.
+
+### Hippopotamus.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Hippopotamidae > Hippopotamus > Hippopotamus amphibius.
+Profile. A large semi-aquatic mammal found in sub-Saharan African rivers, lakes, and wetlands. It grazes mostly at night and spends much of the day in water. It is territorial in water and can be dangerous to humans. It is not domesticated.
+Game notes. Good clue: huge river mammal.
+
+### Horse.
+Phylogeny. Animalia > Chordata > Mammalia > Perissodactyla > Equidae > Equus > Equus caballus.
+Profile. A domesticated grazing mammal kept worldwide for riding, transport, work, sport, and companionship. It eats grasses, hay, and grains. It is social, fast-running, and highly responsive to training. It is domesticated.
+Game notes. Pair carefully with donkey and zebra.
+
+### Hummingbird, ruby-throated.
+Phylogeny. Animalia > Chordata > Aves > Apodiformes > Trochilidae > Archilochus > Archilochus colubris.
+Profile. A tiny bird found in eastern North America, Central America, and the Caribbean during migration and wintering. It drinks nectar and catches small insects. It can hover by beating its wings extremely fast. It is not domesticated.
+Game notes. Good clue: tiny hovering nectar bird.
+
+### Hyena, spotted.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Hyaenidae > Crocuta > Crocuta crocuta.
+Profile. A powerful carnivore found in parts of sub-Saharan Africa. It hunts and scavenges, eating antelope, zebras, wildebeest, carrion, and many other foods. It lives in complex matriarchal clans and has strong jaws. It is not domesticated.
+Game notes. Good clue: laughing clan carnivore.
+
+
+## I.
+
+### Ibis, African sacred.
+Phylogeny. Animalia > Chordata > Aves > Pelecaniformes > Threskiornithidae > Threskiornis > Threskiornis aethiopicus.
+Profile. A wading bird found in sub-Saharan Africa and parts of the Middle East, with introduced populations elsewhere. It feeds in wetlands, grasslands, and human-altered habitats, eating insects, crustaceans, fish, frogs, and scraps. It is not domesticated.
+Game notes. Good clue: long-billed wading bird.
+
+### Iguana, green.
+Phylogeny. Animalia > Chordata > Reptilia > Squamata > Iguanidae > Iguana > Iguana iguana.
+Profile. A large lizard native to Central America, South America, and the Caribbean, with introduced populations elsewhere. It eats leaves, flowers, and fruit. It climbs well, swims when needed, and uses a throat fan called a dewlap. It is kept as a pet but not domesticated.
+Game notes. Good clue: large green lizard with a dewlap.
+
+### Impala.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Aepyceros > Aepyceros melampus.
+Profile. A medium-sized antelope of eastern and southern Africa. It grazes and browses depending on the season. It lives in herds and is known for high, graceful leaps when escaping predators. It is not domesticated.
+Game notes. Good clue: jumping African antelope.
+
+
+## J.
+
+### Jaguar.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Panthera > Panthera onca.
+Profile. A large cat native to the Americas, especially forests, wetlands, and river systems from Mexico through South America. It eats deer, peccaries, capybaras, caimans, turtles, and fish. It has an exceptionally strong bite and often hunts near water. It is not domesticated.
+Game notes. Pair carefully with leopard.
+
+### Jellyfish, moon.
+Phylogeny. Animalia > Cnidaria > Scyphozoa > Semaeostomeae > Ulmaridae > Aurelia > Aurelia aurita.
+Profile. A translucent marine animal found in coastal waters worldwide. It feeds on plankton and small drifting organisms using stinging cells. It drifts with currents and has a simple body plan without a brain or bones. It is not domesticated.
+Game notes. Good clue: soft drifting animal with tentacles.
+
+### Jerboa, lesser Egyptian.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Dipodidae > Jaculus > Jaculus jaculus.
+Profile. A small desert rodent from North Africa and the Middle East. It eats seeds, roots, and desert vegetation and moves by jumping on long hind legs. It is nocturnal and avoids heat by resting in burrows. It is not domesticated.
+Game notes. Good clue: tiny desert jumper.
+
+
+## K.
+
+### Kangaroo, red.
+Phylogeny. Animalia > Chordata > Mammalia > Diprotodontia > Macropodidae > Osphranter > Osphranter rufus.
+Profile. The largest kangaroo, native to Australia's dry grasslands and shrublands. It eats grasses and other plants and moves efficiently by hopping. Females carry young in a pouch, and males can be much larger than females. It is not domesticated.
+Game notes. Good clue: large hopping marsupial.
+
+### Kingfisher, common.
+Phylogeny. Animalia > Chordata > Aves > Coraciiformes > Alcedinidae > Alcedo > Alcedo atthis.
+Profile. A small bright-blue-and-orange bird found across Europe, North Africa, and Asia. It dives into water to catch fish and aquatic insects. It nests in tunnels dug into riverbanks. It is not domesticated.
+Game notes. Good clue: bright bird that dives for fish.
+
+### Koala.
+Phylogeny. Animalia > Chordata > Mammalia > Diprotodontia > Phascolarctidae > Phascolarctos > Phascolarctos cinereus.
+Profile. A tree-dwelling marsupial native to eastern Australia. It eats eucalyptus leaves and sleeps for long periods to conserve energy. It has a specialized digestive system for tough, toxic leaves. Populations are affected by habitat loss, disease, fires, and climate stress. It is not domesticated.
+Game notes. Good clue: sleepy eucalyptus-eating marsupial.
+
+### Komodo dragon.
+Phylogeny. Animalia > Chordata > Reptilia > Squamata > Varanidae > Varanus > Varanus komodoensis.
+Profile. A giant monitor lizard native to several Indonesian islands. It eats deer, pigs, carrion, and smaller animals. It has a strong bite, keen smell, and venom-associated feeding adaptations. It is not domesticated.
+Game notes. Good clue: largest living lizard.
+
+
+## L.
+
+### Lemur, ring-tailed.
+Phylogeny. Animalia > Chordata > Mammalia > Primates > Lemuridae > Lemur > Lemur catta.
+Profile. A primate native to Madagascar's dry forests and scrublands. It eats fruit, leaves, flowers, bark, and insects. It is social, vocal, and famous for its striped tail. It is not domesticated.
+Game notes. Good clue: Madagascar primate with a striped tail.
+
+### Leopard.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Panthera > Panthera pardus.
+Profile. A large spotted cat found in parts of Africa and Asia. It eats antelope, monkeys, rodents, birds, and many other animals. It is solitary, stealthy, and often carries prey into trees. It is not domesticated.
+Game notes. Pair carefully with jaguar and cheetah.
+
+### Lion.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Panthera > Panthera leo.
+Profile. A social big cat found mainly in sub-Saharan Africa, with a small Asiatic population in India. It hunts antelope, zebras, wildebeest, and other large prey. It lives in prides, and males are known for manes. It is not domesticated.
+Game notes. Good clue: pride-living big cat.
+
+### Llama.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Lama > Lama glama.
+Profile. A domesticated South American camelid descended from wild guanacos. It eats grasses and highland vegetation and is used for fiber, pack transport, meat, and guarding livestock. It is social and adapted to Andean environments. It is domesticated.
+Game notes. Pair carefully with alpaca.
+
+### Lobster, American.
+Phylogeny. Animalia > Arthropoda > Malacostraca > Decapoda > Nephropidae > Homarus > Homarus americanus.
+Profile. A large marine crustacean of the northwest Atlantic. It lives on rocky seafloors and eats mollusks, fish, worms, and carrion. It has large claws and grows by molting. It is commercially harvested but not domesticated.
+Game notes. Good clue: clawed seafood crustacean.
+
+### Lynx, Eurasian.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Lynx > Lynx lynx.
+Profile. A medium-sized wild cat found across northern and central Eurasia. It eats deer, hares, birds, and small mammals. It has tufted ears, long legs, and large paws for moving through snow. It is not domesticated.
+Game notes. Good clue: tufted-ear forest cat.
+
+
+## M.
+
+### Macaw, scarlet.
+Phylogeny. Animalia > Chordata > Aves > Psittaciformes > Psittacidae > Ara > Ara macao.
+Profile. A large colorful parrot of Central and South American tropical forests. It eats fruits, seeds, nuts, and clay from mineral licks. It is intelligent, social, and loud. It is kept in captivity but not domesticated.
+Game notes. Good clue: bright red tropical parrot.
+
+### Mantis, European.
+Phylogeny. Animalia > Arthropoda > Insecta > Mantodea > Mantidae > Mantis > Mantis religiosa.
+Profile. A predatory insect found across Europe, Africa, Asia, and introduced parts of North America. It eats other insects and sometimes small vertebrates. It hunts by remaining still and striking quickly with spined forelegs. It is not domesticated.
+Game notes. Good clue: insect with praying arms.
+
+### Meerkat.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Herpestidae > Suricata > Suricata suricatta.
+Profile. A small mongoose from southern African deserts and dry grasslands. It eats insects, scorpions, spiders, eggs, small reptiles, and plants. It lives in groups with sentries watching for predators. It is not domesticated.
+Game notes. Good clue: standing desert sentry.
+
+### Moose.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Cervidae > Alces > Alces alces.
+Profile. The largest deer, found across northern North America, Europe, and Asia. It browses leaves, twigs, aquatic plants, and bark. Males grow broad palmate antlers and are strong swimmers. It is not domesticated.
+Game notes. Good clue: huge deer with broad antlers.
+
+### Mosquito, yellow fever.
+Phylogeny. Animalia > Arthropoda > Insecta > Diptera > Culicidae > Aedes > Aedes aegypti.
+Profile. A small mosquito associated with tropical, subtropical, and urban habitats worldwide. Females drink blood for egg production, while both sexes feed on nectar. It can transmit several human diseases. It is not domesticated.
+Game notes. Good clue: tiny biting insect.
+
+### Mouse, house.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Muridae > Mus > Mus musculus.
+Profile. A small rodent found worldwide in association with humans. It eats seeds, grains, scraps, and many stored foods. It reproduces quickly and is widely used in scientific research. Fancy and laboratory strains are domesticated.
+Game notes. Pair carefully with rat.
+
+
+## N.
+
+### Narwhal.
+Phylogeny. Animalia > Chordata > Mammalia > Cetacea > Monodontidae > Monodon > Monodon monoceros.
+Profile. An Arctic whale found around Greenland, Canada, Norway, and Russia. It eats fish, squid, and shrimp. Males usually have a long spiral tusk, which is an enlarged tooth. It is not domesticated.
+Game notes. Good clue: Arctic whale with a tusk.
+
+### Newt, smooth.
+Phylogeny. Animalia > Chordata > Amphibia > Urodela > Salamandridae > Lissotriton > Lissotriton vulgaris.
+Profile. A small amphibian found across Europe and parts of western Asia. It breeds in ponds and spends much of the year on land. It eats insects, worms, crustaceans, and other small invertebrates. It is not domesticated.
+Game notes. Pair carefully with salamander.
+
+### Nightingale, common.
+Phylogeny. Animalia > Chordata > Aves > Passeriformes > Muscicapidae > Luscinia > Luscinia megarhynchos.
+Profile. A small migratory songbird breeding in Europe and western Asia and wintering in Africa. It eats insects, worms, berries, and other small foods. It is famous for its powerful, complex song. It is not domesticated.
+Game notes. Good clue: small bird known for beautiful singing.
+
+### Nudibranch, Spanish shawl.
+Phylogeny. Animalia > Mollusca > Gastropoda > Nudibranchia > Flabellinopsidae > Flabellinopsis > Flabellinopsis iodinea.
+Profile. A colorful sea slug found along the Pacific coast of North America. It feeds on hydroids and can incorporate defensive chemicals from prey. It lacks a shell as an adult and has bright warning colors. It is not domesticated.
+Game notes. Good clue: colorful shell-less sea slug.
+
+
+## O.
+
+### Octopus, common.
+Phylogeny. Animalia > Mollusca > Cephalopoda > Octopoda > Octopodidae > Octopus > Octopus vulgaris.
+Profile. A soft-bodied marine mollusk found in tropical and temperate seas. It eats crabs, clams, fish, and other marine animals. It is intelligent, uses camouflage, squeezes through small spaces, and can manipulate objects with its arms. It is not domesticated.
+Game notes. Good clue: eight-armed camouflage expert.
+
+### Orangutan, Bornean.
+Phylogeny. Animalia > Chordata > Mammalia > Primates > Hominidae > Pongo > Pongo pygmaeus.
+Profile. A great ape native to Borneo's forests. It eats fruit, leaves, bark, insects, and occasional small animals. It is highly arboreal, intelligent, and often more solitary than African great apes. It is not domesticated.
+Game notes. Good clue: orange tree-dwelling great ape.
+
+### Orca.
+Phylogeny. Animalia > Chordata > Mammalia > Cetacea > Delphinidae > Orcinus > Orcinus orca.
+Profile. A large oceanic dolphin found worldwide. It eats fish, seals, dolphins, whales, sharks, and other prey depending on population and learned hunting culture. It lives in social groups and uses coordinated hunting strategies. It is not domesticated.
+Game notes. Good clue: black-and-white apex predator dolphin.
+
+### Ostrich.
+Phylogeny. Animalia > Chordata > Aves > Struthioniformes > Struthionidae > Struthio > Struthio camelus.
+Profile. A large flightless bird native to Africa. It eats grasses, seeds, leaves, flowers, and small animals. It runs quickly, has powerful legs, and lays very large eggs. It is farmed but not fully domesticated in the same way as chickens.
+Game notes. Good clue: largest living bird.
+
+### Otter, Eurasian.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Mustelidae > Lutra > Lutra lutra.
+Profile. A semi-aquatic mammal found across Europe, Asia, and parts of North Africa. It eats fish, amphibians, crustaceans, and aquatic invertebrates. It is a strong swimmer with dense waterproof fur. It is not domesticated.
+Game notes. Good clue: playful river hunter.
+
+### Owl, barn.
+Phylogeny. Animalia > Chordata > Aves > Strigiformes > Tytonidae > Tyto > Tyto alba.
+Profile. A pale nocturnal bird of prey found on many continents. It eats rodents, shrews, small birds, and insects. It hunts by sound using a heart-shaped facial disc that funnels noise to its ears. It is not domesticated.
+Game notes. Good clue: heart-faced night hunter.
+
+
+## P.
+
+### Panda, giant.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Ursidae > Ailuropoda > Ailuropoda melanoleuca.
+Profile. A bear native to mountain forests of central China. It eats mostly bamboo despite having carnivore ancestry. It spends much of the day feeding and has a false thumb that helps grip bamboo. It is not domesticated.
+Game notes. Good clue: black-and-white bamboo bear.
+
+### Parrot, African grey.
+Phylogeny. Animalia > Chordata > Aves > Psittaciformes > Psittacidae > Psittacus > Psittacus erithacus.
+Profile. A highly intelligent parrot native to central and western African forests. It eats fruit, seeds, nuts, and vegetation. It is known for vocal learning and problem-solving. It is kept in captivity but not domesticated.
+Game notes. Good clue: talking grey parrot with a red tail.
+
+### Peacock, Indian peafowl.
+Phylogeny. Animalia > Chordata > Aves > Galliformes > Phasianidae > Pavo > Pavo cristatus.
+Profile. A large bird native to South Asia and introduced elsewhere. Males have elaborate iridescent tail displays used in courtship. It eats seeds, insects, plants, and small animals. It is semi-domesticated or ornamental in many places.
+Game notes. Use peafowl as the species-level answer when precision matters.
+
+### Penguin, emperor.
+Phylogeny. Animalia > Chordata > Aves > Sphenisciformes > Spheniscidae > Aptenodytes > Aptenodytes forsteri.
+Profile. The largest penguin, native to Antarctica. It eats fish, krill, and squid and dives deeply in cold seas. It breeds on sea ice, and males incubate eggs through harsh winter conditions. It is not domesticated.
+Game notes. Good clue: largest penguin.
+
+### Pig, domestic.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Suidae > Sus > Sus scrofa.
+Profile. A domesticated form of the wild boar. It eats roots, tubers, grains, fruit, insects, scraps, and many human-provided feeds. It is intelligent, social, and kept worldwide for meat and other uses. It is domesticated.
+Game notes. Pair carefully with wild boar.
+
+### Platypus.
+Phylogeny. Animalia > Chordata > Mammalia > Monotremata > Ornithorhynchidae > Ornithorhynchus > Ornithorhynchus anatinus.
+Profile. An egg-laying mammal native to eastern Australia and Tasmania. It hunts aquatic insects, crustaceans, and worms in rivers and streams. It has a duck-like bill, webbed feet, electroreception, and venomous spurs in males. It is not domesticated.
+Game notes. Good clue: egg-laying mammal with a bill.
+
+### Polar bear.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Ursidae > Ursus > Ursus maritimus.
+Profile. A large Arctic bear adapted to sea ice. It eats mainly seals and hunts from ice platforms. It has insulating fat, dense fur, and large paws for swimming and walking on snow. Populations are affected by sea-ice loss. It is not domesticated.
+Game notes. Good clue: white Arctic bear.
+
+
+## Q.
+
+### Quail, common.
+Phylogeny. Animalia > Chordata > Aves > Galliformes > Phasianidae > Coturnix > Coturnix coturnix.
+Profile. A small ground-dwelling bird found across Europe, western Asia, and Africa through migration. It eats seeds, grains, shoots, and insects. It hides in grasslands and farmland and is more often heard than seen. This wild species is not domesticated, though related quail are farmed.
+Game notes. Good clue: small ground bird.
+
+### Quetzal, resplendent.
+Phylogeny. Animalia > Chordata > Aves > Trogoniformes > Trogonidae > Pharomachrus > Pharomachrus mocinno.
+Profile. A bright green bird of Central American cloud forests. It eats fruit, insects, lizards, and small frogs. Males have long tail coverts and strong cultural importance in Mesoamerica. It is not domesticated.
+Game notes. Good clue: green cloud-forest bird with long tail feathers.
+
+
+## R.
+
+### Rabbit, European.
+Phylogeny. Animalia > Chordata > Mammalia > Lagomorpha > Leporidae > Oryctolagus > Oryctolagus cuniculus.
+Profile. A burrowing herbivore native to southwestern Europe and northwestern Africa, with introduced populations elsewhere. It eats grasses, herbs, bark, and agricultural plants. Domestic rabbits descend from this species, while wild populations can be invasive in introduced ranges. Domestic forms are domesticated.
+Game notes. Pair carefully with hare.
+
+### Raccoon.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Procyonidae > Procyon > Procyon lotor.
+Profile. A nocturnal mammal native to North America and introduced to parts of Europe and Asia. It eats fruit, nuts, insects, eggs, fish, small animals, and human food. It has dexterous front paws and adapts well to cities. It is not domesticated.
+Game notes. Good clue: masked trash-can explorer.
+
+### Rat, brown.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Muridae > Rattus > Rattus norvegicus.
+Profile. A highly adaptable rodent found worldwide near humans. It eats grains, scraps, insects, meat, and many stored foods. It is intelligent, social, and reproduces quickly. Laboratory and fancy rats are domesticated forms of this species.
+Game notes. Pair carefully with mouse.
+
+### Raven, common.
+Phylogeny. Animalia > Chordata > Aves > Passeriformes > Corvidae > Corvus > Corvus corax.
+Profile. A large black corvid found across much of the Northern Hemisphere. It eats carrion, insects, eggs, small animals, grains, and human scraps. It is highly intelligent, playful, and known for complex calls. It is not domesticated.
+Game notes. Good clue: large clever black bird.
+
+### Rhinoceros, white.
+Phylogeny. Animalia > Chordata > Mammalia > Perissodactyla > Rhinocerotidae > Ceratotherium > Ceratotherium simum.
+Profile. A large grazing rhinoceros from Africa. It eats grasses and has a wide square mouth adapted for grazing. It has two horns and lives in savannas and grasslands. Populations are intensively managed because of poaching pressure. It is not domesticated.
+Game notes. Good clue: two-horned grazing giant.
+
+
+## S.
+
+### Salamander, fire.
+Phylogeny. Animalia > Chordata > Amphibia > Urodela > Salamandridae > Salamandra > Salamandra salamandra.
+Profile. A black-and-yellow amphibian native to Europe. It lives in damp forests and eats insects, worms, slugs, and other small invertebrates. Its bright pattern warns predators of skin toxins. It is not domesticated.
+Game notes. Good clue: black-and-yellow forest amphibian.
+
+### Sea lion, California.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Otariidae > Zalophus > Zalophus californianus.
+Profile. A coastal marine mammal native to the eastern North Pacific. It eats fish, squid, and other marine animals. It has external ear flaps and can rotate its flippers to move on land better than true seals. It is not domesticated.
+Game notes. Pair carefully with seal.
+
+### Seahorse, lined.
+Phylogeny. Animalia > Chordata > Actinopterygii > Syngnathiformes > Syngnathidae > Hippocampus > Hippocampus erectus.
+Profile. A small marine fish found in the western Atlantic. It eats tiny crustaceans and planktonic prey by suction feeding. Males carry developing young in a brood pouch. It is kept in aquariums but not domesticated.
+Game notes. Good clue: fish where the male carries babies.
+
+### Seal, harbor.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Phocidae > Phoca > Phoca vitulina.
+Profile. A coastal marine mammal found across the Northern Hemisphere. It eats fish, squid, and crustaceans. It rests on rocks, beaches, and ice and swims with strong hind flippers. It is not domesticated.
+Game notes. Pair carefully with sea lion.
+
+### Shark, great white.
+Phylogeny. Animalia > Chordata > Chondrichthyes > Lamniformes > Lamnidae > Carcharodon > Carcharodon carcharias.
+Profile. A large predatory shark found in temperate and subtropical oceans. It eats fish, rays, seals, sea lions, carrion, and other marine animals. It has replaceable teeth and a strong sense of smell. It is not domesticated.
+Game notes. Use as the representative shark entry.
+
+### Sheep.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Ovis > Ovis aries.
+Profile. A domesticated grazing mammal kept worldwide for wool, meat, milk, hides, and land management. It eats grasses, hay, and other plants. It is social, flock-forming, and dependent on human management in domestic settings. It is domesticated.
+Game notes. Easy warm-up animal.
+
+### Sloth, brown-throated three-toed.
+Phylogeny. Animalia > Chordata > Mammalia > Pilosa > Bradypodidae > Bradypus > Bradypus variegatus.
+Profile. A slow-moving tree-dwelling mammal from Central and South American forests. It eats leaves and has a low-energy lifestyle. Algae can grow in its fur, helping camouflage it. It is not domesticated.
+Game notes. Good clue: slow upside-down tree mammal.
+
+### Snail, garden.
+Phylogeny. Animalia > Mollusca > Gastropoda > Stylommatophora > Helicidae > Cornu > Cornu aspersum.
+Profile. A land snail native to the Mediterranean region and western Europe and introduced widely. It eats leaves, flowers, fruit, and decaying plant matter. It uses a coiled shell for protection and moves on a muscular foot. It is farmed in some places but not domesticated in the usual pet or livestock sense.
+Game notes. Good clue: slow animal with a shell.
+
+### Snake, corn.
+Phylogeny. Animalia > Chordata > Reptilia > Squamata > Colubridae > Pantherophis > Pantherophis guttatus.
+Profile. A nonvenomous snake native to the southeastern and central United States. It eats rodents, birds, eggs, and small reptiles. It kills prey by constriction and is common in the pet trade. Captive lines are selectively bred, but the species is not broadly domesticated.
+Game notes. Use as the representative snake entry.
+
+### Spider, cross orb-weaver.
+Phylogeny. Animalia > Arthropoda > Arachnida > Araneae > Araneidae > Araneus > Araneus diadematus.
+Profile. A web-building spider common across Europe and introduced to parts of North America. It catches flying insects in circular orb webs. It has a pale cross-like marking on the abdomen and rebuilds or repairs its web regularly. It is not domesticated.
+Game notes. Use as the representative spider entry.
+
+### Squid, giant.
+Phylogeny. Animalia > Mollusca > Cephalopoda > Oegopsida > Architeuthidae > Architeuthis > Architeuthis dux.
+Profile. A deep-ocean cephalopod found in many oceans. It eats fish and other squid and is preyed on by sperm whales. It has long tentacles, large eyes, and a mysterious deep-sea lifestyle. It is not domesticated.
+Game notes. Good clue: huge deep-sea cephalopod.
+
+### Swan, mute.
+Phylogeny. Animalia > Chordata > Aves > Anseriformes > Anatidae > Cygnus > Cygnus olor.
+Profile. A large white waterbird native to Europe and Asia and introduced elsewhere. It eats aquatic plants, algae, grains, and small invertebrates. It forms pair bonds and is territorial during breeding. It is kept ornamentally but not domesticated.
+Game notes. Good clue: large white graceful waterbird.
+
+
+## T.
+
+### Tapir, South American.
+Phylogeny. Animalia > Chordata > Mammalia > Perissodactyla > Tapiridae > Tapirus > Tapirus terrestris.
+Profile. A forest mammal from South America with a short flexible snout. It eats leaves, fruit, aquatic plants, and shoots. It is an important seed disperser and usually lives alone. It is not domesticated.
+Game notes. Good clue: forest animal with a mini trunk.
+
+### Tiger.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Felidae > Panthera > Panthera tigris.
+Profile. A large striped cat native to Asia. It hunts deer, wild pigs, buffalo, and other prey, usually alone. It is a strong swimmer and uses stripes as camouflage in vegetation. It is not domesticated.
+Game notes. Good clue: striped big cat.
+
+### Toad, common.
+Phylogeny. Animalia > Chordata > Amphibia > Anura > Bufonidae > Bufo > Bufo bufo.
+Profile. A warty amphibian found across much of Europe and western Asia. It eats insects, worms, slugs, and other invertebrates. It spends much of its life on land and returns to water to breed. It is not domesticated.
+Game notes. Pair carefully with frog.
+
+### Tortoise, Galapagos.
+Phylogeny. Animalia > Chordata > Reptilia > Testudines > Testudinidae > Chelonoidis > Chelonoidis niger.
+Profile. A giant tortoise native to the Galapagos Islands. It eats grasses, cactus pads, leaves, and fruit. It is long-lived, slow-moving, and important for shaping island vegetation. It is not domesticated.
+Game notes. Good clue: giant island tortoise.
+
+### Toucan, toco.
+Phylogeny. Animalia > Chordata > Aves > Piciformes > Ramphastidae > Ramphastos > Ramphastos toco.
+Profile. A large-billed bird found in South American forests, savannas, and woodland edges. It eats fruit, insects, eggs, and small animals. Its huge bill helps with feeding, display, and heat regulation. It is not domesticated.
+Game notes. Good clue: bird with a huge colorful bill.
+
+### Turkey, wild.
+Phylogeny. Animalia > Chordata > Aves > Galliformes > Phasianidae > Meleagris > Meleagris gallopavo.
+Profile. A large ground bird native to North America. It eats seeds, nuts, berries, insects, and small animals. Domestic turkeys descend from this species, while wild turkeys are strong runners and capable short-distance fliers. Domestic forms are domesticated.
+Game notes. Pair carefully with chicken.
+
+### Turtle, green sea.
+Phylogeny. Animalia > Chordata > Reptilia > Testudines > Cheloniidae > Chelonia > Chelonia mydas.
+Profile. A marine turtle found in tropical and subtropical seas. Adults eat mostly seagrass and algae, while young turtles eat more animal matter. Females return to beaches to nest. It is not domesticated.
+Game notes. Pair carefully with tortoise.
+
+
+## U.
+
+### Umbrellabird, Amazonian.
+Phylogeny. Animalia > Chordata > Aves > Passeriformes > Cotingidae > Cephalopterus > Cephalopterus ornatus.
+Profile. A black rainforest bird found in the western Amazon Basin. It eats fruit and some insects. Males have a large crest and throat wattle used in display. It is not domesticated.
+Game notes. Good hard clue: black bird with an umbrella-like crest.
+
+### Urchin, purple sea.
+Phylogeny. Animalia > Echinodermata > Echinoidea > Camarodonta > Strongylocentrotidae > Strongylocentrotus > Strongylocentrotus purpuratus.
+Profile. A spiny marine invertebrate found along the Pacific coast of North America. It grazes on kelp and algae using a five-part jaw structure. It can strongly affect kelp forest ecosystems when predators decline. It is not domesticated.
+Game notes. Good clue: round spiny ocean grazer.
+
+
+## V.
+
+### Vicuna.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Camelidae > Vicugna > Vicugna vicugna.
+Profile. A wild South American camelid of high Andean grasslands. It grazes on tough grasses and lives in family groups. It produces very fine wool and is the wild relative of the alpaca. It is not domesticated.
+Game notes. Pair carefully with llama and alpaca.
+
+### Viper, common European adder.
+Phylogeny. Animalia > Chordata > Reptilia > Squamata > Viperidae > Vipera > Vipera berus.
+Profile. A venomous snake found across Europe and parts of Asia. It eats small mammals, lizards, amphibians, and birds. It often basks to regulate body temperature and usually avoids humans. It is not domesticated.
+Game notes. Good clue: venomous European snake.
+
+### Vole, common.
+Phylogeny. Animalia > Chordata > Mammalia > Rodentia > Cricetidae > Microtus > Microtus arvalis.
+Profile. A small grassland rodent found across much of Europe and Asia. It eats grasses, roots, seeds, and crops. It lives in tunnels and runways and can have rapid population cycles. It is not domesticated.
+Game notes. Pair carefully with mouse.
+
+### Vulture, griffon.
+Phylogeny. Animalia > Chordata > Aves > Accipitriformes > Accipitridae > Gyps > Gyps fulvus.
+Profile. A large scavenging bird found in parts of Europe, North Africa, and Asia. It feeds mainly on carrion and helps clean ecosystems by consuming dead animals. It soars on thermal air currents while searching for food. It is not domesticated.
+Game notes. Good clue: soaring carrion-eating bird.
+
+
+## W.
+
+### Walrus.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Odobenidae > Odobenus > Odobenus rosmarus.
+Profile. A large Arctic marine mammal found around sea ice and shallow coastal waters. It eats clams, worms, snails, and other seafloor invertebrates. It has tusks, whiskers, and thick blubber. It is not domesticated.
+Game notes. Good clue: tusked Arctic marine mammal.
+
+### Warthog, common.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Suidae > Phacochoerus > Phacochoerus africanus.
+Profile. A wild pig of sub-Saharan African savannas and grasslands. It eats grasses, roots, bulbs, fruit, insects, and carrion. It kneels on its front legs while feeding and uses burrows for shelter. It is not domesticated.
+Game notes. Good clue: African pig with tusks and facial bumps.
+
+### Weasel, least.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Mustelidae > Mustela > Mustela nivalis.
+Profile. A small carnivorous mammal found across the Northern Hemisphere. It eats mice, voles, birds, eggs, and other small prey. It is slim, fast, and able to enter rodent tunnels. It is not domesticated.
+Game notes. Pair carefully with ferret.
+
+### Whale shark.
+Phylogeny. Animalia > Chordata > Chondrichthyes > Orectolobiformes > Rhincodontidae > Rhincodon > Rhincodon typus.
+Profile. The largest living fish, found in warm oceans worldwide. It filter-feeds on plankton, small fish, and fish eggs. Despite its size, it is generally gentle and slow-moving. It is not domesticated.
+Game notes. Good clue: largest fish, not a whale.
+
+### Wolf, gray.
+Phylogeny. Animalia > Chordata > Mammalia > Carnivora > Canidae > Canis > Canis lupus.
+Profile. A social canid found across parts of North America, Europe, and Asia. It hunts deer, elk, moose, bison calves, beavers, and smaller animals. It lives in packs and communicates with howls, scent, and body language. Domestic dogs descend from wolves, but gray wolves are not domesticated.
+Game notes. Pair carefully with dog and fox.
+
+### Wombat, common.
+Phylogeny. Animalia > Chordata > Mammalia > Diprotodontia > Vombatidae > Vombatus > Vombatus ursinus.
+Profile. A burrowing marsupial native to southeastern Australia and Tasmania. It eats grasses, roots, sedges, and bark. It has strong claws, a backward-facing pouch, and cube-shaped feces. It is not domesticated.
+Game notes. Good clue: stocky burrowing Australian marsupial.
+
+### Worm, common earthworm.
+Phylogeny. Animalia > Annelida > Clitellata > Haplotaxida > Lumbricidae > Lumbricus > Lumbricus terrestris.
+Profile. A soil-dwelling annelid native to Europe and introduced widely. It eats decaying organic matter and soil microorganisms. It aerates soil, mixes organic material, and supports nutrient cycling. It is not domesticated, though people culture worms for composting and bait.
+Game notes. Good clue: soil animal that helps compost.
+
+
+## X.
+
+### X-ray tetra.
+Phylogeny. Animalia > Chordata > Actinopterygii > Characiformes > Characidae > Pristella > Pristella maxillaris.
+Profile. A small freshwater fish native to South America. It lives in coastal drainages and eats small invertebrates, plankton, and plant matter. Its translucent body gives it the name x-ray tetra. It is common in aquariums but not domesticated.
+Game notes. Good clue: transparent little aquarium fish.
+
+### Xenopus, African clawed frog.
+Phylogeny. Animalia > Chordata > Amphibia > Anura > Pipidae > Xenopus > Xenopus laevis.
+Profile. An aquatic frog native to sub-Saharan Africa. It eats insects, worms, crustaceans, fish, and other small aquatic animals. It has clawed hind feet and has been widely used in biomedical research. It is captive-bred but not domesticated.
+Game notes. Useful for the difficult X slot.
+
+
+## Y.
+
+### Yak, domestic.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Bos > Bos grunniens.
+Profile. A high-altitude bovine kept across the Himalayas, Tibetan Plateau, and Central Asian mountains. It eats grasses, sedges, lichens, and alpine vegetation. It provides milk, meat, fiber, hides, transport, and fuel from dung. It is domesticated.
+Game notes. Good clue: shaggy mountain cattle.
+
+### Yellowjacket, common wasp.
+Phylogeny. Animalia > Arthropoda > Insecta > Hymenoptera > Vespidae > Vespula > Vespula vulgaris.
+Profile. A social wasp native to Eurasia and introduced elsewhere. It eats nectar, fruit, insects, and human food scraps. Colonies build paper nests, and workers can sting repeatedly. It is not domesticated.
+Game notes. Good clue: striped social wasp.
+
+
+## Z.
+
+### Zebra finch.
+Phylogeny. Animalia > Chordata > Aves > Passeriformes > Estrildidae > Taeniopygia > Taeniopygia guttata.
+Profile. A small seed-eating bird native to Australia and nearby islands. It lives in flocks, breeds readily after rain, and is common in aviculture. Captive pet lines are captive-bred and semi-domesticated. Wild populations are not domesticated.
+Game notes. Pair carefully with zebra.
+
+### Zebra, plains.
+Phylogeny. Animalia > Chordata > Mammalia > Perissodactyla > Equidae > Equus > Equus quagga.
+Profile. A striped wild horse relative found in eastern and southern Africa. It grazes on grasses and lives in herds. Its stripes may help with social recognition, camouflage, thermoregulation, and biting-fly deterrence. It is not domesticated.
+Game notes. Good clue: striped horse relative.
+
+### Zebu.
+Phylogeny. Animalia > Chordata > Mammalia > Artiodactyla > Bovidae > Bos > Bos indicus.
+Profile. A domesticated humped cattle type common in South Asia, Africa, and tropical regions worldwide. It eats grasses and crop byproducts and is valued for heat tolerance, drought tolerance, milk, meat, and draft work. It is domesticated.
+Game notes. Good clue: humped tropical cattle.

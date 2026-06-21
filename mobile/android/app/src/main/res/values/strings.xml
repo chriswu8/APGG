@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">APGG</string>
+    <string name="title_activity_main">APGG</string>
+    <string name="package_name">com.cwu.apgg</string>
+    <string name="custom_url_scheme">com.cwu.apgg</string>
+</resources>

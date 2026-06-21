@@ -1,0 +1,13 @@
+{
+  "name": "apgg",
+  "version": "1.0.0",
+  "description": "Animal & Plant Guessing Game — a private, chat-based 20-questions game for two, with a server-authoritative catalog and live co-op sync. Zero dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check:catalog": "node lib/catalog.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
