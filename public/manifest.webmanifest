@@ -1,0 +1,17 @@
+{
+  "name": "APGG — Animal & Plant Guessing Game",
+  "short_name": "APGG",
+  "description": "A private chat-based 20-questions guessing game for two.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1411",
+  "theme_color": "#0f1411",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

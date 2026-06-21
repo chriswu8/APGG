@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0f1411" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>APGG</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <script>
+      // Apply the saved theme (or the system default) before first paint — avoids a flash.
+      (function () {
+        try {
+          var t = localStorage.getItem('apggTheme');
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/config.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="btn-theme" class="icon-btn" title="Toggle light / dark" aria-label="Toggle light or dark mode"></button>
+        <button id="btn-menu" class="icon-btn" title="Room / switch player" aria-label="Room and player">
+          <span id="player-name">APGG</span>
+        </button>
+      </div>
+      <h1 class="logo">APGG</h1>
+      <nav class="nav">
+        <button id="nav-play" class="icon-btn" title="Play">💬</button>
+        <button id="nav-notify" class="icon-btn" title="Notifications">🔔</button>
+        <button id="nav-stats" class="icon-btn" title="Stats">📊</button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Setup: create or join a room -->
+      <section id="view-setup" class="view hidden">
+        <div class="panel">
+          <h2>Animal &amp; Plant Guessing Game</h2>
+          <p class="panel-sub">A private 20-questions game for two. One of you hides an animal or plant; the other asks yes/no questions and guesses.</p>
+
+          <form id="create-form" class="stack">
+            <label class="field-label">Start a new room</label>
+            <input id="create-name" type="text" maxlength="24" autocomplete="off" placeholder="Your name" />
+            <button type="submit" class="primary">Create room</button>
+          </form>
+
+          <div class="or-divider"><span>or</span></div>
+
+          <form id="join-form" class="stack">
+            <label class="field-label">Join with a code</label>
+            <input id="join-code" type="text" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="Room code (e.g. K7QM)" class="code-input" />
+            <input id="join-name" type="text" maxlength="24" autocomplete="off" placeholder="Your name" />
+            <button type="submit" class="primary">Join room</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Room / play -->
+      <section id="view-room" class="view hidden">
+        <div class="room-bar">
+          <button id="room-code-chip" class="room-code" title="Tap to copy the join code">Room <b id="room-code">····</b></button>
+          <div id="room-players" class="room-players"></div>
+        </div>
+
+        <!-- Between rounds (no active round) -->
+        <div id="phase-idle" class="phase hidden">
+          <div id="idle-reveal" class="reveal-wrap"></div>
+          <div class="idle-actions">
+            <button id="btn-new-round" class="primary">Start a round</button>
+            <p id="idle-hint" class="view-sub"></p>
+          </div>
+        </div>
+
+        <!-- Keeper is choosing the secret -->
+        <div id="phase-setup-keeper" class="phase hidden">
+          <h3 class="phase-title">You're the Keeper — pick a secret</h3>
+          <div class="mode-toggle" id="mode-toggle">
+            <button type="button" class="mode-btn" data-mode="animal">🐾 Animal</button>
+            <button type="button" class="mode-btn" data-mode="plant">🌿 Plant</button>
+          </div>
+          <input id="secret-search" type="text" autocomplete="off" placeholder="Search by common name…" disabled />
+          <div id="secret-results" class="search-results"></div>
+        </div>
+
+        <!-- Guesser waiting during setup -->
+        <div id="phase-setup-guesser" class="phase hidden">
+          <p class="waiting">⏳ <span id="setup-keeper-name">Your partner</span> is choosing a secret…</p>
+        </div>
+
+        <!-- Active round + reveal -->
+        <div id="phase-play" class="phase hidden">
+          <div id="secret-panel" class="secret-panel hidden"></div>
+          <div id="round-meta" class="round-meta"></div>
+          <div id="chat-thread" class="chat-thread"></div>
+
+          <!-- Guesser controls (active) -->
+          <div id="guesser-controls" class="controls hidden">
+            <div class="guesser-actions">
+              <button id="btn-open-guess" type="button" class="guess-cta">🎯 Make a guess</button>
+              <button id="btn-giveup" type="button" class="danger giveup-btn">🏳️ Give up</button>
+            </div>
+            <form id="question-form" class="chat-input">
+              <input id="question-input" type="text" maxlength="280" autocomplete="off" placeholder="Ask a yes/no question…" />
+              <button type="submit" class="primary">Ask</button>
+            </form>
+          </div>
+
+          <!-- Keeper controls (active) -->
+          <div id="keeper-controls" class="controls hidden">
+            <div id="answer-buttons" class="answer-buttons"></div>
+            <form id="reply-form" class="chat-input">
+              <input id="reply-input" type="text" maxlength="280" autocomplete="off" placeholder="Optional reply (sent with your tap)…" />
+              <button type="submit" class="ghost">Send text</button>
+            </form>
+          </div>
+
+          <!-- Conceded: guesser gave up, waiting for the keeper to reveal -->
+          <div id="concede-guesser" class="controls hidden">
+            <p class="concede-note">🏳️ You gave up. Waiting for <span id="concede-keeper-name">your partner</span> to reveal the answer…</p>
+          </div>
+
+          <!-- Conceded: keeper can now reveal -->
+          <div id="concede-keeper" class="controls hidden">
+            <p class="concede-note"><span id="concede-guesser-name">Your partner</span> gave up — show them the answer!</p>
+            <button id="btn-reveal" type="button" class="primary">Reveal the answer</button>
+          </div>
+
+          <!-- End-of-round actions -->
+          <div id="end-controls" class="controls hidden">
+            <button id="btn-next-round" class="primary">Next round</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section id="view-stats" class="view hidden">
+        <h2 class="view-title">Stats</h2>
+        <p class="view-sub">Fewer questions is a sharper solve. Solve as the guesser to grow your streak.</p>
+        <div id="stats-content"></div>
+      </section>
+    </main>
+
+    <!-- Guess modal -->
+    <div id="guess-modal" class="modal hidden">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3>Your final guess</h3>
+          <button id="guess-close" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <p class="modal-sub" id="guess-mode-hint">Search the catalog and pick an entry.</p>
+        <input id="guess-search" type="text" autocomplete="off" placeholder="Search…" />
+        <div id="guess-results" class="search-results"></div>
+      </div>
+    </div>
+
+    <!-- Notifications (ntfy) modal -->
+    <div id="notify-modal" class="modal hidden">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h3>🔔 Turn notifications</h3>
+          <button id="notify-close" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <div id="notify-body"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Art only (transparent). Mouse + Bunny (the couple) with a carrot and a
+       leafy lettuce. Wrapped in a scale-down so it sits inside the adaptive-icon
+       safe zone (the launcher may mask to a circle). -->
+  <g transform="translate(512 524) scale(0.86) translate(-512 -524)" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- ============ BUNNY (left, cream) ============ -->
+    <g>
+      <ellipse cx="322" cy="266" rx="40" ry="120" fill="#f6f1e7" transform="rotate(-13 322 266)"/>
+      <ellipse cx="404" cy="256" rx="40" ry="120" fill="#f6f1e7" transform="rotate(9 404 256)"/>
+      <ellipse cx="322" cy="272" rx="18" ry="86" fill="#f3b4c1" transform="rotate(-13 322 272)"/>
+      <ellipse cx="404" cy="262" rx="18" ry="86" fill="#f3b4c1" transform="rotate(9 404 262)"/>
+      <ellipse cx="362" cy="448" rx="126" ry="116" fill="#f6f1e7"/>
+      <circle cx="300" cy="478" r="22" fill="#f3b4c1" opacity="0.55"/>
+      <circle cx="424" cy="478" r="22" fill="#f3b4c1" opacity="0.55"/>
+      <circle cx="322" cy="446" r="16" fill="#2f2a26"/>
+      <circle cx="402" cy="446" r="16" fill="#2f2a26"/>
+      <circle cx="327" cy="441" r="5" fill="#ffffff"/>
+      <circle cx="407" cy="441" r="5" fill="#ffffff"/>
+      <path d="M362 476 l-12 -9 h24 z" fill="#e8869a"/>
+      <path d="M362 485 q-12 13 -24 4 M362 485 q12 13 24 4" fill="none" stroke="#caa0a6" stroke-width="5"/>
+    </g>
+
+    <!-- ============ MOUSE (right, grey) ============ -->
+    <g>
+      <path d="M772 558 C 872 542 900 472 856 434" fill="none" stroke="#a7abb6" stroke-width="16"/>
+      <circle cx="606" cy="382" r="74" fill="#b9bcc6"/>
+      <circle cx="742" cy="382" r="74" fill="#b9bcc6"/>
+      <circle cx="606" cy="382" r="44" fill="#f3b4c1"/>
+      <circle cx="742" cy="382" r="44" fill="#f3b4c1"/>
+      <ellipse cx="674" cy="472" rx="122" ry="116" fill="#b9bcc6"/>
+      <circle cx="640" cy="468" r="16" fill="#2f2a26"/>
+      <circle cx="708" cy="468" r="16" fill="#2f2a26"/>
+      <circle cx="645" cy="463" r="5" fill="#ffffff"/>
+      <circle cx="713" cy="463" r="5" fill="#ffffff"/>
+      <ellipse cx="674" cy="510" rx="15" ry="11" fill="#e8869a"/>
+      <path d="M674 514 q-70 -2 -104 -24 M674 518 q-70 14 -106 8 M674 514 q70 -2 104 -24 M674 518 q70 14 106 8"
+            fill="none" stroke="#cfd2da" stroke-width="4"/>
+    </g>
+
+    <!-- ============ CARROT (bottom-left) ============ -->
+    <g>
+      <ellipse cx="348" cy="700" rx="12" ry="30" fill="#4aa85a" transform="rotate(-26 348 700)"/>
+      <ellipse cx="372" cy="688" rx="12" ry="32" fill="#54b766"/>
+      <ellipse cx="396" cy="700" rx="12" ry="30" fill="#4aa85a" transform="rotate(26 396 700)"/>
+      <path d="M338 730 Q372 716 406 730 L385 860 Q372 904 359 860 Z" fill="#ef8a3c"/>
+      <path d="M356 756 l20 -6 M362 792 l22 -6 M366 826 l16 -5" fill="none" stroke="#d9742a" stroke-width="5"/>
+    </g>
+
+    <!-- ============ LETTUCE (bottom-right) ============ -->
+    <g>
+      <ellipse cx="664" cy="804" rx="112" ry="86" fill="#3f8a4f"/>
+      <ellipse cx="628" cy="722" rx="20" ry="34" fill="#57b765" transform="rotate(-16 628 722)"/>
+      <ellipse cx="700" cy="722" rx="20" ry="34" fill="#57b765" transform="rotate(16 700 722)"/>
+      <ellipse cx="600" cy="790" rx="50" ry="72" fill="#57b765" transform="rotate(-20 600 790)"/>
+      <ellipse cx="728" cy="790" rx="50" ry="72" fill="#57b765" transform="rotate(20 728 790)"/>
+      <ellipse cx="664" cy="752" rx="54" ry="64" fill="#6cc878"/>
+      <ellipse cx="664" cy="800" rx="58" ry="66" fill="#82d28f"/>
+      <ellipse cx="664" cy="792" rx="32" ry="44" fill="#d6f0d2"/>
+    </g>
+
+  </g>
+</svg>
